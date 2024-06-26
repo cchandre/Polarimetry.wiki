@@ -15,3 +15,9 @@
    - variables: (&rho;, &psi;)
 - `4POLAR 3D`: 3D 4POLAR fluorescence (beta)
    - variables: (&rho;, &psi;, &eta;)
+
+The colormap for &rho; is `hsv` (and `colorwheel` from [Colorcet](https://colorcet.holoviz.org/) for colorblind-friendly visualization). 
+
+The colormap for &psi;, S<sub>2</sub>, S<sub>4</sub>, S<sub>SHG</sub> is `jet` (and `viridis` for colorblind-friendly visualization). 
+
+The colormap for &eta; is `plasma`.   
