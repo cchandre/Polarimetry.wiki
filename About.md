@@ -21,7 +21,7 @@ Copyright(c) 2021, Cristel Chandre
 All rights reserved. 
 
 
-PyPOLAR was created using Python with packages Tkinter (CustomTkinter), NumPy, SciPy, OpenCV, scikit-image, Matplotlib, openpyxl, tksheet, colorcet, joblib 
+PyPOLAR was created using Python with packages [Tkinter](https://docs.python.org/3/library/tkinter.html) ([CustomTkinter](https://customtkinter.tomschimansky.com/)), [NumPy](https://numpy.org/), [SciPy](https://scipy.org/), [OpenCV](https://github.com/opencv/opencv-python), [scikit-image](https://scikit-image.org/), [Matplotlib](https://matplotlib.org/), [openpyxl](https://openpyxl.readthedocs.io/en/stable/), [tksheet](https://github.com/ragardner/tksheet), [colorcet](https://colorcet.holoviz.org/), [joblib](https://joblib.readthedocs.io/en/stable/) 
 
 
 PyPOLAR uses Material Design icons by Google
