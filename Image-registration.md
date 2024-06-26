@@ -1,4 +1,4 @@
-When the selected method of analysis is `4POLAR 2D` or `4POLAR 3D`, an image registration is needed. This image registration overlays the four images taken at four different polarization angles. 
+When the selected method of analysis is `4POLAR 2D` or `4POLAR 3D`, an image registration is needed. This image registration overlays the four images taken at four different polarization angles. This procedure is performed using the [scale-invariant feature transform (SIFT)](http://www.scholarpedia.org/article/Scale_Invariant_Feature_Transform) algorithm. 
 
 
 Two options: 
