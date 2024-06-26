@@ -2,7 +2,7 @@
 
 [Left panel](https://github.com/cchandre/Polarimetry/wiki/left-panel)
 
-[Tab: Intensity]()
+[Tab: Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity-tab)
 
 [Tab: Thesholding/Mask]()
 
