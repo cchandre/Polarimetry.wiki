@@ -8,7 +8,7 @@
 
 [Tab: Options](https://github.com/cchandre/Polarimetry/wiki/Options)
 
-[Tab: Advanced](https://github.com/cchandre/Polarimetry/wiki/Advanced)
+[Tab: Advanced](https://github.com/cchandre/Polarimetry/wiki/Advanced-options)
 
 [ROI Manager](https://github.com/cchandre/Polarimetry/wiki/ROI-Manager)
 
