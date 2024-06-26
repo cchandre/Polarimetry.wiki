@@ -1,0 +1,16 @@
+The ROI Manager helps you edit, select, tag and save regions of interest (ROI) for a facilitated use of ROIs and for future uses. 
+
+
+Click <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png" alt=" " width="30"/> to open the ROI Manager. 
+    
+ - `ROI`: displays the index of the ROI, as displayed in the intensity and thresholding/mask images.
+ - `name`: to be entered by the user as a tag of the specific ROI; it will be saved in the MS Excel.
+ - `group `: to be entered by the user as a tag of the specific group the ROI belongs to; it will be saved in the MS Excel.
+ - `select`: select the ROIs to be considered in the analysis.
+ - `delete`: select the ROIs to be permanently deleted (then click the button `Delete` to actually delete them and update the table and images).
+ - (for versions < 2.5) Button `Commit`: click this button to commit the changes made to the labels of the ROIs (names, groups and selection).
+ - Button `Save`: save the information on all the ROIs as a binary `.pyroi` file.
+ - Button `Load`: load the ROIs from a binary `.pyroi` file.
+ - Button `Delete`: permanently deletes all the ROIs selected in `delete`; ROIs are renumbered in the ROI Manager and in the intensity and thresholding/mask images.
+
+Use the toggle header to select or deselect all ROIs. 
