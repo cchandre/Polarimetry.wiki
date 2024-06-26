@@ -8,7 +8,7 @@ Options
 
 Advanced
 
-ROI manager
+[ROI Manager](https://github.com/cchandre/Polarimetry/wiki/ROIManager)
 
 Tutorials
 
