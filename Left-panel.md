@@ -4,7 +4,8 @@
 
     - `Open file` (`.tiff` or `.tif` stack file)  <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " width="30"/> 
     - `Open folder` (containing `.tiff` or `.tif` stack files) <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png" alt=" " width="30"/> 
-    - `Open analysis` (a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis) <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png" alt=" " width="30"/> or `Open figure` (a `.pyfig` pickled file saved from a previous PyPOLAR analysis) <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png" alt=" " width="30"/> 
+    - `Open analysis` (a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis) <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png" alt=" " width="30"/> 
+    - `Open figure` (a `.pyfig` pickled file saved from a previous PyPOLAR analysis) <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png" alt=" " width="30"/> 
 
 The analysis is performed with 8 or 16-bit images. In case of 32-bit images, they are converted to 16-bit images before analysis.   
 
@@ -16,4 +17,4 @@ The analysis is performed with 8 or 16-bit images. In case of 32-bit images, the
 
 For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build_fill.png" alt=" " width="30"/>
 
-  * <ins>Add ROI: </ins>  <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/>   select a region of interest (ROI) on the [Thresholding/Mask](#thresholdingmask-tab) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/regions-of-interest-ROI)
+  * <ins>Add ROI: </ins>  <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/>   select a region of interest (ROI) on the [Thresholding/Mask](#thresholdingmask-tab) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/regions-of-interest-(ROI))
