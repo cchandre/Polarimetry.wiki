@@ -1,8 +1,10 @@
 [PyPOLAR home](https://github.com/cchandre/Polarimetry/wiki/Home)
 
-Left panel
+[Left panel](https://github.com/cchandre/Polarimetry/wiki/left-panel)
 
-Right panel
+[Tab: Intensity]()
+
+[Tab: Thesholding/Mask]()
 
 [Tab: Options](https://github.com/cchandre/Polarimetry/wiki/Options)
 
