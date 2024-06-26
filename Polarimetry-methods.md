@@ -6,4 +6,4 @@
 - `SHG`: second-harmonic generation
 - `2PF`: two-photon fluorescence
 - `4POLAR 2D`: 2D 4POLAR fluorescence 
-- `4POLAR 3D`: 3D 4POLAR fluorescence
+- `4POLAR 3D`: 3D 4POLAR fluorescence (beta)
