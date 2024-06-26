@@ -1,6 +1,6 @@
 
 - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/home.png" alt=" " width="30"/> <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/backward.png" alt=" " width="30"/> <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/forward.png" alt=" " width="30"/>: Home, Forward and Back buttons  
-Forward and Back are used to navigate back and forth between previously defined views in [Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity) and [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/thresholding-mask) tabs. They have no meaning unless you have already navigated somewhere else using the pan and zoom buttons. Home takes you to the first, default view of your data.
+Forward and Back are used to navigate back and forth between previously defined views in [Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity) and [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tabs. They have no meaning unless you have already navigated somewhere else using the pan and zoom buttons. Home takes you to the first, default view of your data.
 
 - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/pan.png" alt=" " width="30"/>: Pan/Zoom button
 
