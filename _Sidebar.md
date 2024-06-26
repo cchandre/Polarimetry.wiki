@@ -1,9 +1,9 @@
-- Left panel
+Left panel
 
-- Right panel
+Right panel
 
-- Options
+Options
 
-- Advanced
+Advanced
 
-- About
+[About]()
