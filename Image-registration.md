@@ -11,7 +11,11 @@ If the SIFT registration is unsuccessful or unsatifactory, the parameters of the
 
     Click 'Perform' to redo the registration. If at any stage, you want to abort registration, click 'Cancel'. A new registration can be initiated by selecting '4POLAR 2D' or '4POLAR 3D' as the method of analysis.
 
-   * What if the file `Whitelight.tif` is missing? Use [Fiji](https://imagej.net/software/fiji/) to create `Whitelight.tif` from a beads image file.
+***
+
+## Troubleshooting:
+
+- What if the file `Whitelight.tif` is missing? Use [Fiji](https://imagej.net/software/fiji/) to create `Whitelight.tif` from a beads image file.
      - Open the beads image file with [Fiji](https://imagej.net/software/fiji/).
      - Adjust the brightness/contrast settings (Tab Image > Adjust > Brightness/Contrast) to visualize the four quadrants that contain the beads. You can manually set the intensity range with the "Set" button of the brightness/contrast window if needed.
      - Using the *Oval* selection tool, draw a circle over the upper left quadrant; use shift to make the selection circular.
