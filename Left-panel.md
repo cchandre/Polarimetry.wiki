@@ -1,11 +1,11 @@
-  * <ins>Choice of polarimetry method:</ins> Select one of the [polarimetry methods](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
+  * <ins>Choice of polarimetry method:</ins> select one of the [polarimetry methods](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
 
   * <ins> Download data to be analyzed: </ins> <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png" alt=" " width="30"/> 
 
-    - `Open file` (`.tiff` or `.tif` stack file)  <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " width="30"/> 
-    - `Open folder` (containing `.tiff` or `.tif` stack files) <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png" alt=" " width="30"/> 
-    - `Open analysis` (a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis) <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png" alt=" " width="30"/> 
-    - `Open figure` (a `.pyfig` pickled file saved from a previous PyPOLAR analysis) <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png" alt=" " width="30"/> 
+    - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " width="30"/> `Open file`: select a `.tiff` or `.tif` stack file  
+    - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png" alt=" " width="30"/> `Open folder`: select a folder containing `.tiff` or `.tif` stack files  
+    - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png" alt=" " width="30"/> `Open analysis`: select a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis  
+    - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png" alt=" " width="30"/> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis
 
 The analysis is performed with 8 or 16-bit images. In case of 32-bit images, they are converted to 16-bit images before analysis.   
 
