@@ -1,6 +1,6 @@
-  * <ins>Choice of polarimetry method:</ins> select one of the [polarimetry methods](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
+  * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/microscope.png" alt=" " width="30"/>: select the polarimetry method among the [list](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
 
-  * <ins> Download data to be analyzed: </ins> <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png" alt=" " width="30"/> 
+  * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png" alt=" " width="30"/>: download data to be analyzed:  
 
     - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " width="30"/> `Open file`: select a `.tiff` or `.tif` stack file  
     - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png" alt=" " width="30"/> `Open folder`: select a folder containing `.tiff` or `.tif` stack files  
@@ -9,7 +9,7 @@
 
 The analysis is performed with 8 or 16-bit images. In case of 32-bit images, they are converted to 16-bit images before analysis.   
 
-  * <ins>Select the method of analysis:</ins>  <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build.png" alt=" " width="30"/> 
+  * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build.png" alt=" " width="30"/>: select the method of analysis:  
     - `Thresholding (manual)`: thresholding and regions of interest are manually selected for each stack  
     - `Thresholding (auto)`: thresholding and regions of interest are selected for the first stack and applied to each stack to be analyzed in batch mode  
     - `Mask (manual)`: a binary segmentation mask is applied to the analysis; the name of the segmentation mask has to be identical to the one of the stack with a `.png` extension  
@@ -17,4 +17,4 @@ The analysis is performed with 8 or 16-bit images. In case of 32-bit images, the
 
 For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build_fill.png" alt=" " width="30"/>
 
-  * <ins>Add ROI: </ins>  <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/>   select a region of interest (ROI) on the [Thresholding/Mask](#thresholdingmask-tab) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
+  * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/> : select a region of interest (ROI) on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/thresholding-mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
