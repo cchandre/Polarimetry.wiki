@@ -1,3 +1,5 @@
+[PyPOLAR home](https://github.com/cchandre/Polarimetry/wiki/Home)
+
 Left panel
 
 Right panel
