@@ -4,9 +4,9 @@ Left panel
 
 Right panel
 
-Options
+[Tab: Options](https://github.com/cchandre/Polarimetry/wiki/Options)
 
-Advanced
+[Tab: Advanced](https://github.com/cchandre/Polarimetry/wiki/Advanced)
 
 [ROI Manager](https://github.com/cchandre/Polarimetry/wiki/ROI-Manager)
 
