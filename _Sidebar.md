@@ -4,7 +4,7 @@
 
 [Tab: Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity-tab)
 
-[Tab: Thesholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding---Mask)
+[Tab: Thesholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask)
 
 [Tab: Options](https://github.com/cchandre/Polarimetry/wiki/Options)
 
