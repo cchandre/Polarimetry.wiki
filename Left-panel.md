@@ -20,3 +20,5 @@ For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img sr
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/>: select a region of interest (ROI) on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/thresholding-mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
 
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/play.png" alt=" " width="30"/>: click on play once the methods and data are selected; the icon becomes red <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/pause.png" alt=" " width="30"/> during the analysis
+
+  * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/close.png" alt=" " width="30"/>: click on close figures to close all windows containing output figures
