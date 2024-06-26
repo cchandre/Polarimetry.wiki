@@ -1,4 +1,4 @@
-#### Dark
+## Dark
 
 The `Used dark value` indicated in the entry box is the value used in the analysis to remove the small residual intensity of the stack. The default is the `Calculated dark value` indicated above the entry box. To change it, select the switch and enter the chosen value in the entry box. For `1PF`, the minimum possible value is 480.
 
@@ -8,7 +8,7 @@ The `Used dark value` indicated in the entry box is the value used in the analys
 ***
 
 
-#### Polarization
+## Polarization
 
 * The value of the offset angle used in the analysis is indicated. This angle (in degrees) is measured according to the convention mentioned in the [Options](#options-tab) tab. In order to manually change this value, the switch should be set to 'On'.
 
@@ -18,7 +18,7 @@ The offset angle and the polarization direction are saved in the MS Excel file (
 
 ***
 
-#### Disk cone / Calibration data (for 1PF and 4POLAR)
+## Disk cone / Calibration data (for 1PF and 4POLAR)
 
 For 1PF: The drop down menu lists all the disk cones included in the app. If the disk cone to be used is not in the list, select `other`and download the appropriate disk cone. The choice of disk cone also sets the value for the offset angle.
 Click the button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo.png" alt=" " width="30"/> to visualize the disk cone used in the `1PF` analysis. The name of the disk cone used in the analysis is displayed on the lower part of the panel. The name of the disk cone is saved in the MS Excel file (see `Save output` in the [Options](#options-tab) tab). 
@@ -28,13 +28,13 @@ Select the distribution of the polarization angles (0&deg;, 45&deg;, 90&deg;, 13
 
 ***
 
-#### Binning
+## Binning
 
 This option is used to improve the quality of the stack if the signal is too weak. It performs a convolution of the stack with a kernel of 1's of size `Bin width` x `Bin height`. A side effect is a blurring of the stack as displayed in the intensity images. The binning values are saved in the MS Excel file (see `Save output` in the [Options](#options-tab) tab).
 
 ***
 
-#### Rotation
+## Rotation
 
 * `Stick (deg)`: (editable) value of the angle (in degrees) to arbitrarily rotate the sticks (following the above-mentioned convention: positive=counter-clockwise, negative=clockwise)
 * `Figure (deg)`: (editable) value of the angle (in degrees) to arbitrarily rotate the entire figure (following the above-mentioned convention: positive=counter-clockwise, negative=clockwise)
@@ -42,6 +42,6 @@ This option is used to improve the quality of the stack if the signal is too wea
 
 ***
 
-#### Intensity removal
+## Intensity removal
 
 This option is used to remove some intensity from the stack. First, define the size in pixels (`Bin width` and `Bin height`) of the patch in the part of the intensity image. Second, select a point (center of the patch of size `Bin width` x `Bin height`) in the intensity image by clicking the button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/removal.png" alt=" " width="30"/>. Third, choose the value `Factor` (between 0 and 1) for the fraction of the mean intensity of the patch to be removed from the stack. The mean value over the selected patch weighted by the chosen factor is removed from the entire stack. The value `Removed intensity value` which is substracted from the stack is indicated in the lower part of the panel.
