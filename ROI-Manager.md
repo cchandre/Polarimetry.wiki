@@ -1,4 +1,4 @@
-The ROI Manager helps you edit, select, tag and save [regions of interest (ROI)](https://github.com/cchandre/Polarimetry/wiki/regions-of-interest-(ROI)) for a facilitated use of ROIs and for future uses. 
+The ROI Manager helps you edit, select, tag and save [regions of interest (ROI)](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI)) for a facilitated use of ROIs and for future uses. 
 
 
 Click <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png" alt=" " width="30"/> to open the ROI Manager. 
