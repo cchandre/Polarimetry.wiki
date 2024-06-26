@@ -6,4 +6,4 @@ Options
 
 Advanced
 
-[About]()
+[About](https://github.com/cchandre/Polarimetry/wiki/About)
