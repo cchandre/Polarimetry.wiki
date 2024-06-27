@@ -1,4 +1,4 @@
-[PyPOLAR home](https://github.com/cchandre/Polarimetry/wiki/Home)
+[PyPOLARwiki home](https://github.com/cchandre/Polarimetry/wiki/Home)
 
 [Left panel](https://github.com/cchandre/Polarimetry/wiki/left-panel)
 
