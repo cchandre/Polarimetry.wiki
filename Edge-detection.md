@@ -1,6 +1,6 @@
-Click the button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> to open a window for the determination of the edges of the thresholded image (click 'Compute') as displayed in the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab, or the contours of the dowloaded image (click 'Download').
+Click the (orange) button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> to open a window for the determination of the edges of the thresholded image (click 'Compute') as displayed in the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab, or the contours of the dowloaded image (click 'Download').
 
-The activation of the edge detection creates a new tab `Edge detection` in which the [parameters](#parameters) of the edge detection can be tuned. 
+The activation of the edge detection creates a new tab `Edge detection` in which the [parameters](#parameters) of the edge detection can be tuned. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> becomes blue when activated. 
 
 The edges are displayed as blue lines on the thresholded image. 
 
@@ -12,7 +12,7 @@ To compute the edges, the Canny edge detector `cv2.Canny` is used with two param
 
 The obtained contours are smoothed out using a Savitzky-Golay filter [`scipy.savgol_filter`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.savgol_filter.html) with third-order polynomials and a window length defined by `Smoothing window` (in pixels) in the [Edge Detection](#parameters) tab. From these smooth contours, the angles and the normal to the contours are computed. The angles &rho; with respect to the contours are computed in a layer around the contours defined by `Layer width` (in pixels) in the [Edge Detection](#parameters) tab. There is the possibility to slightly move away from the contour by changing `Distance from contour` in the [Edge Detection](#parameters) tab. All the selected figures involving &rho; are duplicated using the relative values of &rho; with respect to the contours.  
 
-To close the edge detection module, click the (blue) button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/>.  
+To close the edge detection module, click the (blue) button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/>. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> goes back to orange. 
 
 For more information on the Canny edge detection, click [here](https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html)
 
