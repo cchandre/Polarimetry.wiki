@@ -6,7 +6,7 @@ The basic elements to perform an analysis are listed on the left panel: select a
 
 The list of methods is available [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
 
-Note that when 4POLAR2D or 4POLAR3Dis selected, an image registration is needed (see [here](https://github.com/cchandre/Polarimetry/wiki/image-registration) for more details) 
+Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is needed (see [here](https://github.com/cchandre/Polarimetry/wiki/image-registration) for more details) 
 
 ***
 
