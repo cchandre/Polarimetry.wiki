@@ -4,6 +4,8 @@
 - `1PF`: one-photon fluorescence
    - variables: (&rho;, &psi;)
    defined as: given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle,   
+   - reference: [A. Kress, X. Wang, H. Ranchon, J. Savatier, H. Rigneault, P. Ferrand, S. Brasselet, *Mapping the local organization of cell membranes using excitation-polarization-resolved confocal fluorescence microscopy*, Biophys. J. 105, 127-136 (2013)](https://doi.org/10.1016/j.bpj.2013.05.043)
+
 - `CARS`: coherent anti-Stokes Raman scattering 
    - variables: (&rho;, S<sub>2</sub>, S<sub>4</sub>)
    defined as given $\sqrt{I({\bf x},\alpha)}=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$ and $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi-\rho)$ where $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi({\bf x})={\rm atan2} \frac{b_4}{a_4}$
