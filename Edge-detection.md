@@ -10,6 +10,8 @@ To compute the edges, the Canny edge detector `cv2.Canny` is used with two param
 
 To close the edge detection module, click the (blue) button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/>.  
 
+For more information on the Canny edge detection, click [here](https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html)
+
 *** 
 
 ## Parameters
