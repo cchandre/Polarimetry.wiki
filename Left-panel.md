@@ -2,7 +2,7 @@ The basic elements to perform an analysis are listed on the left panel: select a
 
 ***
 
-## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/microscope.png" alt=" " width="30"/>: select a polarimetry method 
+## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/microscope.png" alt=" " align="center" width="30"/>: select a polarimetry method 
 
 The list of methods is available [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
 
@@ -10,7 +10,7 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is needed
 
 ***
 
-## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png" alt=" " width="30"/>: download data to be analyzed
+## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png" alt=" " align="center" width="30"/>: download data to be analyzed
 
 - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " width="30"/> `Open file`: select a `.tiff` or `.tif` stack file  
 - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png" alt=" " width="30"/> `Open folder`: select a folder containing `.tiff` or `.tif` stack files  
@@ -19,7 +19,7 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is needed
 
 *** 
 
-## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build.png" alt=" " width="30"/>: select the method of analysis
+## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build.png" alt=" " align="center" width="30"/>: select the method of analysis
 
 - `Thresholding (manual)`: thresholding and regions of interest are manually selected for each stack  
 - `Thresholding (auto)`: thresholding and regions of interest are selected for the first stack and applied to each stack to be analyzed in batch mode  
@@ -30,13 +30,13 @@ For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img sr
 
 ***
 
-## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/>: select one of several region(s) of interest (ROI) 
+## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " align="center" width="30"/>: select one of several region(s) of interest (ROI) 
 
 Click ‘Add ROI’. This selection is made on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
 
 ***
 
-## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/play.png" alt=" " width="30"/>: click on ‘Analysis’  
+## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/play.png" alt=" " align="center" width="30"/>: click on ‘Analysis’  
 
 Once the methods and data are selected, click on ‘Analysis’ to perform the analysis; the icon becomes red <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/pause.png" alt=" " width="30"/> during the analysis
 
@@ -44,6 +44,6 @@ The analysis is performed with 8 or 16-bit images. In case of 32-bit images, the
 
 ***
 
-## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/close.png" alt=" " width="30"/>: close figures
+## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/close.png" alt=" " align="center" width="30"/>: close figures
 
 Click on close figures to close all windows containing output figures
