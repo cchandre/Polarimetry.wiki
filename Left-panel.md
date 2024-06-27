@@ -1,5 +1,7 @@
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/microscope.png" alt=" " width="30"/>: select the polarimetry method among the [list](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
 
+***
+
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png" alt=" " width="30"/>: download data to be analyzed:  
 
     - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " width="30"/> `Open file`: select a `.tiff` or `.tif` stack file  
@@ -7,7 +9,7 @@
     - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png" alt=" " width="30"/> `Open analysis`: select a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis  
     - <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png" alt=" " width="30"/> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis
 
-The analysis is performed with 8 or 16-bit images. In case of 32-bit images, they are converted to 16-bit images before analysis.   
+*** 
 
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build.png" alt=" " width="30"/>: select the method of analysis:  
     - `Thresholding (manual)`: thresholding and regions of interest are manually selected for each stack  
@@ -17,8 +19,16 @@ The analysis is performed with 8 or 16-bit images. In case of 32-bit images, the
 
 For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build_fill.png" alt=" " width="30"/>
 
+***
+
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/>: select a region of interest (ROI) on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
 
+***
+
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/play.png" alt=" " width="30"/>: click on play once the methods and data are selected; the icon becomes red <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/pause.png" alt=" " width="30"/> during the analysis
+
+The analysis is performed with 8 or 16-bit images. In case of 32-bit images, they are converted to 16-bit images before analysis.  
+
+***
 
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/close.png" alt=" " width="30"/>: click on close figures to close all windows containing output figures
