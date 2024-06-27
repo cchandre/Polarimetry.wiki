@@ -51,5 +51,5 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   Note that the stem (i.e., filename without the extension) of the saved files is the stem of the analyzed polar stack. If the same polar stack is used for multiple analyses, the data are appended in the same MS Excel file.
   Using the option menu `Figures`, select the format of the figures to be saved (as selected in the Figures table for the variables selected in the Variables table). Possible formats are `.pdf` (default), `.png`, `.jpeg`, `.tif` and `.pyfig` (for later use in `Open figure`). 
 
- * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png" alt=" " align="center" width="30"/> reinitializes the `Show/Save` and `Variable` tables.
+ * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png" alt=" " align="center" width="30"/> reinitializes the `Show/Save` and [`Variables`](#variables) tables.
 
