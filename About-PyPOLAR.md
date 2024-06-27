@@ -28,3 +28,6 @@ PyPOLAR was created using Python with packages [Tkinter](https://docs.python.org
 
 
 PyPOLAR uses [Material Design](https://fonts.google.com/icons) icons by Google
+
+The code was compiled with Python 3.8.16 with the packages listed in [requirements.txt](https://github.com/cchandre/Polarimetry/blob/master/pypolar/requirements.txt), and the app was created using [PyInstaller](https://pyinstaller.org/) 5.12.0.  
+The macOS `.dmg` was created using [DMG Canvas](https://www.araelium.com/dmgcanvas), and the MS Windows `.exe` using [InstallForge](https://installforge.net/).
