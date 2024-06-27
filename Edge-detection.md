@@ -12,7 +12,7 @@ The obtained contours are smoothed out using a Savitzky-Golay filter [`scipy.sav
 
 From these smooth contours, the angles and the normal to the contours are computed. The angles &rho; with respect to the contours are computed in a layer around the contours defined by `Layer width` (in pixels) in the [Edge Detection](#parameters) tab. There is the possibility to slightly move away from the contour by changing `Distance from contour` in the [Edge Detection](#parameters) tab. All the selected figures involving &rho; are duplicated using the relative values of &rho; with respect to the contours.  
 
-To close the edge detection module, click the (blue) button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/>. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> goes back to orange. 
+To close the edge detection module, click the (blue) button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/>. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/> goes back to orange. 
 
 For more information on the Canny edge detection, click [here](https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html) and [here](https://en.wikipedia.org/wiki/Canny_edge_detector)
 
