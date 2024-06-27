@@ -30,7 +30,7 @@ The image registration proceeds as follows:
    
 ***
 
-## Troubleshooting:
+## Troubleshooting
 
 - What if the file `Whitelight.tif` is missing? Use [Fiji](https://imagej.net/software/fiji/) to create `Whitelight.tif` from a beads image file.
      - Open the beads image file with [Fiji](https://imagej.net/software/fiji/).
