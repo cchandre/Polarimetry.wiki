@@ -31,15 +31,15 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   
   * Spinner for the number of bins used in histograms (default=60)
 
-  * Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/crop.png" alt=" " width="30"/>: click to open the Crop Manager. Enter the x-range (xlim) and y-range (ylim) and then click `Crop` for cropping figures; or click `Get` to get the x-range and y-range of the active figure; click on 'Create ROI' to create a rectangular ROI with the set limit on the active figure; the values are also the ones used in the saved animated gif (see `Save output`). Click on `Reset` to go back to the original x-range and y-range.
+  * Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/crop.png" alt=" " align="center" width="30"/>: click to open the Crop Manager. Enter the x-range (xlim) and y-range (ylim) and then click `Crop` for cropping figures; or click `Get` to get the x-range and y-range of the active figure; click on 'Create ROI' to create a rectangular ROI with the set limit on the active figure; the values are also the ones used in the saved animated gif (see `Save output`). Click on `Reset` to go back to the original x-range and y-range.
   
 
 ***
 
 ## Miscellaneous tools
-* Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/query_stats.png" alt=" " width="30"/>: Click this button to visualize the accuracy of the fitting per pixel. The selection of the pixel is done on the composite figure of &rho;. 
+* Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/query_stats.png" alt=" " align="center" width="30"/>: Click this button to visualize the accuracy of the fitting per pixel. The selection of the pixel is done on the composite figure of &rho;. 
 
-* Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/merge.png" alt=" " width="30"/>: Click this button to merge the histograms of the variables selected in the Variables table. Select the folder containing the `.mat` files to be concatenated. 
+* Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/merge.png" alt=" " align="center" width="30"/>: Click this button to merge the histograms of the variables selected in the Variables table. Select the folder containing the `.mat` files to be concatenated. 
 
  * Checkbox `per ROI`: if selected, the results are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. 
 
@@ -51,5 +51,5 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   Note that the stem (i.e., filename without the extension) of the saved files is the stem of the analyzed polar stack. If the same polar stack is used for multiple analyses, the data are appended in the same MS Excel file.
   Using the option menu `Figures`, select the format of the figures to be saved (as selected in the Figures table for the variables selected in the Variables table). Possible formats are `.pdf` (default), `.png`, `.jpeg`, `.tif` and `.pyfig` (for later use in `Open figure`). 
 
- * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png" alt=" " width="30"/> reinitializes the `Show/Save` and `Variable` tables.
+ * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png" alt=" " align="center" width="30"/> reinitializes the `Show/Save` and `Variable` tables.
 
