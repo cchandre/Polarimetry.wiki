@@ -34,6 +34,11 @@ For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img sr
 
 Click ‘Add ROI’. This selection is made on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
 
+For polygon-shaped ROIs, click successively the left mouse button.  
+For freeform ROIs, click continuously the right mouse button.  
+Double click to close the ROI.  
+
+
 ***
 
 ## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/play.png" alt=" " align="center" width="30"/>: click on ‘Analysis’  
