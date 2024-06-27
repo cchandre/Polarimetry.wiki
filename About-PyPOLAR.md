@@ -1,10 +1,10 @@
 <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " width="100"/> 
 
 
-Website: https://www.fresnel.fr/polarimetry
+- Website: https://www.fresnel.fr/polarimetry
 
 
-Source code available at https://github.com/cchandre/Polarimetry 
+- Source code available at https://github.com/cchandre/Polarimetry 
 
 
 
