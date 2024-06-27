@@ -31,7 +31,7 @@
    - reference: [C. Rimoli, C. Valades Cruz, V. Curcio, M. Mavrakis, S. Brasselet, *4polar-STORM polarized super-resolution imaging of actin filament organization in cells*, Nat. Comm. 13, 301 (2022)](https://doi.org/10.1038/s41467-022-27966-w)
 - `4POLAR 3D`: 3D 4POLAR fluorescence (beta)  
    - variables: (&rho;, &psi;, &eta;)
-   - $\rho\in [0, 180^\circ[$ (orientation), $\eta\in [0^\circ, 90^\circ]$ and $\psi\in [0^\circ, 180^\circ]$
+   - $\rho\in [0, 180^\circ[$ (orientation), $\psi\in [0^\circ, 180^\circ]$ and $\eta\in [0^\circ, 90^\circ]$
 
 The colormap for &rho; is `hsv` (and `colorwheel` from [Colorcet](https://colorcet.holoviz.org/) for colorblind-friendly visualization). 
 
