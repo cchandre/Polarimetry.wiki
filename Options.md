@@ -5,7 +5,7 @@
   * `Composite` image of the variable *C* displays the values of *C* as color-coded pixels on top of the intensity image using the colors in the colormap. For a list of variables for each polarimetry method, click [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
   * `Sticks` image of the variable *C* displays the values of *C* as color-coded sticks (centered around pixels) on top of the intensity image with a color given by the value of *C* and an orientation given by the value of *&rho;*
   * `Histogram` displays the histograms of the selected variables *C*. NB: the histograms for the variables *&rho;* (for all methods) and *&eta;* (for `4POLAR 3D`) are displayed as polar histograms
-  * `Intensity` image displays the intensity image of the [Intensity](#intensity-tab) tab with the applied contrast and the selected numbered ROIs
+  * `Intensity` image displays the intensity image of the [Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity) tab with the applied contrast and the selected numbered ROIs
 
 Check the boxes in the Show column for the figure types to be displayed, and in the Save column for the figures to be saved (as `.tif` files)
 
@@ -16,7 +16,7 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   The `Variables` table lists all the possible variables *C*. Check the boxes for the variables *C* to be displayed and/or saved in the analysis. See the list of variables for each polarimetry method [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods). The second and third columns display the minimum and maximum values of the variables used for the colorbars of histograms and composite and stick maps. These elements are editable (except for &rho;) if the switch is selected.
   
   The colormaps for each variable is detailed [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods).  
-  The format of the figures to be saved is selected using the option menu in the frame `Save output`. 
+  The format of the figures to be saved is selected using the option menu in the frame [`Save output`](#save-output). 
   
 ***
 
