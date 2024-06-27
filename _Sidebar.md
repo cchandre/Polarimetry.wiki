@@ -16,6 +16,10 @@
 
 [Angle orientation](https://github.com/cchandre/Polarimetry/wiki/orientation-convention)
 
+[Image registration](https://github.com/cchandre/Polarimetry/wiki/image-registration)
+
+[Edge detection](https://github.com/cchandre/Polarimetry/wiki/edge-detection)
+
 Tutorials
 
 [About PyPOLAR](https://github.com/cchandre/Polarimetry/wiki/About-pypolar)
