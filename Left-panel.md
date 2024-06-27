@@ -1,4 +1,4 @@
-The basic elements to perform an analysis are: select a polarimetry method, a stack to be analyzed and a method of analysis; then click ‘Analyze’
+The basic elements to perform an analysis are: select a polarimetry method, a stack to be analyzed and a method of analysis; then click the button ‘Analysis’
 
 ***
 
@@ -30,15 +30,15 @@ For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img sr
 
 ***
 
-## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/>: select a region of interest (ROI) 
+## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/>: select one of several region(s) of interest (ROI) 
 
-This selection is made on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
+Click ‘Add ROI’. This selection is made on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
 
 ***
 
-## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/play.png" alt=" " width="30"/>: click on play 
+## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/play.png" alt=" " width="30"/>: click on ‘Analysis’  
 
-Once the methods and data are selected, click on ‘Analyze’ to perform the analysis; the icon becomes red <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/pause.png" alt=" " width="30"/> during the analysis
+Once the methods and data are selected, click on ‘Analysis’ to perform the analysis; the icon becomes red <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/pause.png" alt=" " width="30"/> during the analysis
 
 The analysis is performed with 8 or 16-bit images. In case of 32-bit images, they are converted to 16-bit images before analysis.  
 
