@@ -1,4 +1,4 @@
-[<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " align="center" width="50"/>](https://www.fresnel.fr/polarimetry) The basic elements to perform an analysis are listed on the left panel: select a polarimetry method, a stack to be analyzed and a method of analysis; then click the button ‘Analysis’
+The basic elements to perform an analysis are listed on the left panel: select a polarimetry method, a stack to be analyzed and a method of analysis; then click the button ‘Analysis’
 
 ***
 
