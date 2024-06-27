@@ -1,4 +1,4 @@
-Edge detection aims at identifying edges, defined as curves in an image at which the image brightness changes sharply or has discontinuities. The purpose of detecting sharp changes in image brightness is to capture important events and changes in properties of the image, such as cell boundaries.
+Edge detection aims at identifying edges, defined as curves in an image at which the image brightness changes sharply or has discontinuities. The purpose of detecting sharp changes in image brightness is to capture important events and changes in properties of the image, such as cell boundaries and contours.
 
 The activation of the edge detection creates a new tab `Edge detection` in the right panel of the PyPOLAR app, in which the [parameters](#parameters) of the edge detection can be tuned. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/> becomes blue when activated. 
 
