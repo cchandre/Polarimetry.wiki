@@ -5,7 +5,7 @@
 
 ## `1PF`: one-photon fluorescence
    - variables: (&rho;, &psi;). 
-   - defined as: given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle,   
+   - defined as: given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, the values of &rho; and &psi; are obtained using a linear interpolation on a pre-loaded disk cone. This disk cone can be changed in the [Advanced option](https://github.com/cchandre/Polarimetry/wiki/advanced-options) tab  
    - $\rho\in [0, 180^\circ[$ (orientation) and $\psi\in [0^\circ, 180^\circ]$
    - reference: [A. Kress, X. Wang, H. Ranchon, J. Savatier, H. Rigneault, P. Ferrand, S. Brasselet, *Mapping the local organization of cell membranes using excitation-polarization-resolved confocal fluorescence microscopy*, Biophys. J. 105, 127-136 (2013)](https://doi.org/10.1016/j.bpj.2013.05.043)
 
