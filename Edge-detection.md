@@ -1,4 +1,4 @@
-The activation of the edge detection creates a new tab `Edge detection` in the right panel of the PyPOLAR app, in which the [parameters](#parameters) of the edge detection can be tuned. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> becomes blue when activated. 
+The activation of the edge detection creates a new tab `Edge detection` in the right panel of the PyPOLAR app, in which the [parameters](#parameters) of the edge detection can be tuned. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/> becomes blue when activated. 
 
 The edges are displayed as blue lines on the thresholded image. 
 
