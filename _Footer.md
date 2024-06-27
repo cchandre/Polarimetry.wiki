@@ -1,1 +1,1 @@
-[<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt="PyPOLAR" align="center" width="30"/>](https://www.fresnel.fr/polarimetry) PyPOLAR is developed under BSD 2-Clause License, Copyright(c) 2021          <cristel.chandre@cnrs.fr>
+[<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt="PyPOLAR" align="center" width="30"/>](https://www.fresnel.fr/polarimetry) PyPOLAR is developed under BSD 2-Clause License, Copyright(c) 2021    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;      <cristel.chandre@cnrs.fr>
