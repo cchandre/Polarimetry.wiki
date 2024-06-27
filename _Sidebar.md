@@ -1,14 +1,14 @@
 [PyPOLARwiki home](https://github.com/cchandre/Polarimetry/wiki/Home)
 
-[Left panel](https://github.com/cchandre/Polarimetry/wiki/left-panel)
+<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Left panel](https://github.com/cchandre/Polarimetry/wiki/left-panel)
 
-[Tab: Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity)
+<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity)
 
-[Tab: Thesholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask)
+<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Thesholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask)
 
-[Tab: Options](https://github.com/cchandre/Polarimetry/wiki/Options)
+<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Options](https://github.com/cchandre/Polarimetry/wiki/Options)
 
-[Tab: Advanced](https://github.com/cchandre/Polarimetry/wiki/Advanced-options)
+<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Advanced](https://github.com/cchandre/Polarimetry/wiki/Advanced-options)
 
 [ROI Manager](https://github.com/cchandre/Polarimetry/wiki/ROI-Manager)
 
