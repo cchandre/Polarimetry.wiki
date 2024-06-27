@@ -12,6 +12,8 @@
 
 [ROI Manager](https://github.com/cchandre/Polarimetry/wiki/ROI-Manager)
 
+[Polarimetry methods](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
+
 [Angle orientation](https://github.com/cchandre/Polarimetry/wiki/orientation-convention)
 
 Tutorials
