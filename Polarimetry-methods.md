@@ -6,15 +6,15 @@
    defined as: given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle,   
 - `CARS`: coherent anti-Stokes Raman scattering 
    - variables: (&rho;, S<sub>2</sub>, S<sub>4</sub>)
-   defined as given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$ and $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi_4-\phi_2)$ where $\phi_2({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi_2({\bf x})={\rm atan2} \frac{b_4}{a_4}$
+   defined as given $\sqrt{I({\bf x},\alpha)}=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$ and $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi-\rho)$ where $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi({\bf x})={\rm atan2} \frac{b_4}{a_4}$
 - `SRS`: stimulated Raman scattering 
    - variables: (&rho;, S<sub>2</sub>, S<sub>4</sub>)
-   defined as in `CARS
+   defined as given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$ and $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi-\rho)$ where $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi({\bf x})={\rm atan2} \frac{b_4}{a_4}$
 - `SHG`: second-harmonic generation
    - variables: (&rho;, S<sub>SHG</sub>)
 - `2PF`: two-photon fluorescence
    - variables: (&rho;, S<sub>2</sub>, S<sub>4</sub>)
-   defined as in `CARS 
+   defined as in `SRS`  
 - `4POLAR 2D`: 2D 4POLAR fluorescence 
    - variables: (&rho;, &psi;)
 - `4POLAR 3D`: 3D 4POLAR fluorescence (beta)
