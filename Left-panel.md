@@ -12,10 +12,10 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
 
 ## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png" alt=" " align="center" width="30"/>: download data to be analyzed
 
-- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " width="30"/> `Open file`: select a `.tiff` or `.tif` stack file  
-- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png" alt=" " width="30"/> `Open folder`: select a folder containing `.tiff` or `.tif` stack files  
-- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png" alt=" " width="30"/> `Open analysis`: select a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis  
-- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png" alt=" " width="30"/> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis
+- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " align="center" width="30"/> `Open file`: select a `.tiff` or `.tif` stack file  
+- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png" alt=" " align="center" width="30"/> `Open folder`: select a folder containing `.tiff` or `.tif` stack files  
+- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png" alt=" " align="center" width="30"/> `Open analysis`: select a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis  
+- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png" alt=" " align="center" width="30"/> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis
 
 *** 
 
@@ -26,7 +26,7 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
 - `Mask (manual)`: a binary segmentation mask is applied to the analysis; the name of the segmentation mask has to be identical to the one of the stack with a `.png` extension  
 - `Mask (auto)`: batch analysis, similar to `Thresholding (auto)` but with a segmentation mask applied to each stack   
 
-For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build_fill.png" alt=" " width="30"/>
+For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build_fill.png" alt=" " align="center" width="30"/>
 
 ***
 
