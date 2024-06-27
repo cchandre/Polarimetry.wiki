@@ -17,6 +17,7 @@
 - `2PF`: two-photon fluorescence
    - variables: (&rho;, S<sub>2</sub>, S<sub>4</sub>)
    defined as in `SRS`  
+   - reference: [P. Ferrand, P. Gasecka, A. Kress, X. Wang, F.Z. Bioud, J. Duboisset, S. Brasselet, *Ultimate use of two-photon fluorescence microscopy to map orientational behavior of fluorophores*. Biophys. J. 106 2330–2339 (2014)](https://doi.org/10.1016%2Fj.bpj.2014.04.011)
 - `4POLAR 2D`: 2D 4POLAR fluorescence 
    - variables: (&rho;, &psi;)
 - `4POLAR 3D`: 3D 4POLAR fluorescence (beta)
