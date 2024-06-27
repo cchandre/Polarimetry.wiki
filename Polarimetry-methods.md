@@ -16,7 +16,7 @@
    - reference: [J. Duboisset, P. Berto, P. Gasecka, F.Z. Bioud, P. Ferrand, H. Rigneault, S. Brasselet, *Molecular orientational order probed by coherent anti-Stokes Raman scattering (CARS) and stimulated Raman Scattering (SRS) microscopy: a spectral comparative study*, J. Phys. Chem. B 119, 3242–3249 (2015)](https://doi.org/10.1021/jp5113813)
 - `SHG`: second-harmonic generation
    - variables: (&rho;, S<sub>SHG</sub>)
-   defined as given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_{\rm SHG}({\bf x})=-\frac{\sqrt{a_4^2+b_4^2}-\sqrt{a_2^2+b_2^2}}{2(\sqrt{a_4^2+b_4^2}+\sqrt{a_2^2+b_2^2})}+0.65$ and $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$
+   defined as given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_{\rm SHG}({\bf x})=-\frac{\sqrt{a_4^2+b_4^2}-\sqrt{a_2^2+b_2^2}}{2(\sqrt{a_4^2+b_4^2}+\sqrt{a_2^2+b_2^2})}-0.65$ and $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$
 - `2PF`: two-photon fluorescence
    - variables: (&rho;, S<sub>2</sub>, S<sub>4</sub>)
    defined as in `SRS`  
