@@ -32,6 +32,8 @@ Select the distribution of the polarization angles (0&deg;, 45&deg;, 90&deg;, 13
 
 This option is used to improve the quality of the stack if the signal is too weak. It performs a convolution of the stack with a kernel of 1's of size `Bin width` x `Bin height`. A side effect is a blurring of the stack as displayed in the intensity images. The binning values are saved in the MS Excel file (see `Save output` in the [Options](https://github.com/cchandre/Polarimetry/wiki/options) tab).
 
+For more information on binning, click [here](https://en.wikipedia.org/wiki/Pixel_binning)
+
 ***
 
 ## Rotation
