@@ -18,4 +18,4 @@
 
 Tutorials
 
-[About](https://github.com/cchandre/Polarimetry/wiki/About-pypolar)
+[About PyPOLAR](https://github.com/cchandre/Polarimetry/wiki/About-pypolar)
