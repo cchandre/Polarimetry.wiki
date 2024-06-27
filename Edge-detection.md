@@ -1,6 +1,4 @@
-Click the (orange) button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> to open a window for the determination of the edges of the thresholded image (click 'Compute') as displayed in the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab, or the contours of the dowloaded image (click 'Download').
-
-The activation of the edge detection creates a new tab `Edge detection` in which the [parameters](#parameters) of the edge detection can be tuned. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> becomes blue when activated. 
+The activation of the edge detection creates a new tab `Edge detection` in the right panel of the PyPOLAR app, in which the [parameters](#parameters) of the edge detection can be tuned. The button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " width="30"/> becomes blue when activated. 
 
 The edges are displayed as blue lines on the thresholded image. 
 
