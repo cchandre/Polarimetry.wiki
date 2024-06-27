@@ -22,6 +22,7 @@
    - reference: [P. Ferrand, P. Gasecka, A. Kress, X. Wang, F.Z. Bioud, J. Duboisset, S. Brasselet, *Ultimate use of two-photon fluorescence microscopy to map orientational behavior of fluorophores*. Biophys. J. 106 2330–2339 (2014)](https://doi.org/10.1016%2Fj.bpj.2014.04.011)
 - `4POLAR 2D`: 2D 4POLAR fluorescence 
    - variables: (&rho;, &psi;)
+   - reference: [C. Rimoli, C. Valades Cruz, V. Curcio, M. Mavrakis, S. Brasselet, *4polar-STORM polarized super-resolution imaging of actin filament organization in cells*, Nat. Comm. 13, 301 (2022)](https://doi.org/10.1038/s41467-022-27966-w)
 - `4POLAR 3D`: 3D 4POLAR fluorescence (beta)
    - variables: (&rho;, &psi;, &eta;)
 
