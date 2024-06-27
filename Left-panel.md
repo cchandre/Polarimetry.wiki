@@ -1,5 +1,7 @@
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/microscope.png" alt=" " width="30"/>: select the polarimetry method among the [list](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
 
+Note that when 4POLAR2D or 4POLAR3Dis selected, an image registration is needed (see [here](https://github.com/cchandre/Polarimetry/wiki/image-registration) for more details) 
+
 ***
 
   * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png" alt=" " width="30"/>: download data to be analyzed:  
