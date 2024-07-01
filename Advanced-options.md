@@ -9,12 +9,21 @@ The `Used dark value` indicated in the entry box is the value used in the analys
 
 
 ## Polarization
+<ul>
+<li> The value of the offset angle used in the analysis is indicated. This angle (in degrees) is measured according to the convention mentioned in the [Options](https://github.com/cchandre/Polarimetry/wiki/options) tab. In order to manually change this value, the switch should be set to 'On'. </li>
 
-* The value of the offset angle used in the analysis is indicated. This angle (in degrees) is measured according to the convention mentioned in the [Options](https://github.com/cchandre/Polarimetry/wiki/options) tab. In order to manually change this value, the switch should be set to 'On'.
+<li> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/clockwise_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/clockwise.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/clockwise.png">
+</picture> or <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/counterclockwise_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/counterclockwise.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/counterclockwise.png">
+</picture>: click to select the polarization direction as clockwise or counter-clockwise. The direction shown on the button is the direction chosen in the analysis. 
 
-* <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/clockwise.png" alt=" " align="center" width="30"/> or <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/counterclockwise.png" alt=" " align="center" width="30"/>: click to select the polarization direction as clockwise or counter-clockwise. The direction shown on the button is the direction chosen in the analysis. 
-
-The offset angle and the polarization direction are saved in the MS Excel file (see `Save output` in the [Options](https://github.com/cchandre/Polarimetry/wiki/options) tab).
+The offset angle and the polarization direction are saved in the MS Excel file (see `Save output` in the <a href="https://github.com/cchandre/Polarimetry/wiki/options"> Options</a> tab). </li>
+</ul>
 
 ***
 
