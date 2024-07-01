@@ -70,5 +70,5 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/delete_forever_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png">
-</picture> reinitializes the <a href="#figures"> `Show/Save`</a> and <a href="#variables"> `Variables`</a> tables. </p>
+</picture> reinitializes the <a href="#figures"> Show/Save</a> and <a href="#variables"> Variables</a> tables. </p>
 
