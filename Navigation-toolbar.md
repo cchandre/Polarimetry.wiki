@@ -12,6 +12,7 @@
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/forward.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/forward.png">
 </picture>: Home, Forward and Back buttons  
+
 Forward and Back are used to navigate back and forth between previously defined views in <a href="https://github.com/cchandre/Polarimetry/wiki/intensity"> Intensity</a> and <a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask"> Thresholding/Mask</a> tabs. They have no meaning unless you have already navigated somewhere else using the pan and zoom buttons. Home takes you to the first, default view of your data. </li>
 
 <li> <picture>
