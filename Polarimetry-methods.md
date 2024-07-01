@@ -1,8 +1,8 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/microscope_w.png" alt=" " width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/microscope.png"  alt=" " width="30">
+  <img alt="" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/microscope.png">
 </picture>
-
 
 ***
 
