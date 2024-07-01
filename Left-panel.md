@@ -20,10 +20,28 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
   <img alt="" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/download_file.png">
 </picture> download data to be analyzed </h2>
 
-- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png" alt=" " align="center" width="30"/> `Open file`: select a `.tiff` or `.tif` stack file  
-- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png" alt=" " align="center" width="30"/> `Open folder`: select a folder containing `.tiff` or `.tif` stack files  
-- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png" alt=" " align="center" width="30"/> `Open analysis`: select a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis  
-- <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png" alt=" " align="center" width="30"/> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis
+<ul>
+ <li><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/photo_fill_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png"  alt=" " align="center" width="30">
+  <img alt="" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png">
+</picture> `Open file`: select a `.tiff` or `.tif` stack file  </li>
+ <li><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/folder_open_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png"  alt=" " align="center" width="30">
+  <img alt="" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/folder_open.png">
+</picture> `Open folder`: select a folder containing `.tiff` or `.tif` stack files </li>
+ <li><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/analytics_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png"  alt=" " align="center" width="30">
+  <img alt="" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/analytics.png">
+</picture> `Open analysis`: select a compressed `.pykl` pickled file saved from a previous PyPOLAR analysis </li>
+ <li><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/imagesmode_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png"  alt=" " align="center" width="30">
+  <img alt="" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png">
+</picture> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis </li>
+</ul>
 
 *** 
 
