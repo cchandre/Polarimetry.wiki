@@ -4,9 +4,6 @@
 </picture>
 
 
-<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/microscope.png" alt=" " width="30"/> 
-
-
 ***
 
 ## `1PF`: one-photon fluorescence
