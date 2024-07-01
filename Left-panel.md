@@ -43,7 +43,7 @@ Double click to close the ROI.
 
 ## <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/play.png" alt=" " align="center" width="30"/> click on ‘Analysis’  
 
-Once the methods and data are selected, click on ‘Analysis’ to perform the analysis; the icon becomes red <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/pause.png" alt=" " width="30"/> during the analysis
+Once the methods and data are selected, click on ‘Analysis’ to perform the analysis; the icon becomes red <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/pause.png" alt=" " align="center" width="30"/> during the analysis
 
 The analysis is performed with 8 or 16-bit images. In case of 32-bit images, they are converted to 16-bit images before analysis.  
 
