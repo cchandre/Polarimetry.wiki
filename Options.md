@@ -21,27 +21,42 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
 ***
 
 ## Preferences
-  * Checkbox `Axes on figures`: if selected, the pixel numbers on the axes of each figure is displayed (also visible on the `.tif` images if selected)
+<ul>
+  <li> Checkbox `Axes on figures`: if selected, the pixel numbers on the axes of each figure is displayed (also visible on the `.tif` images if selected) </li>
   
-  * Checkbox `Colorbar on figures`: if selected, the colorbar of each composite or stick figure is displayed (also visible on the `.tif` images if selected)
+  <li> Checkbox `Colorbar on figures`: if selected, the colorbar of each composite or stick figure is displayed (also visible on the `.tif` images if selected) </li>
   
-  * Checkbox `Colorblind-friendly`: if selected, uses colorblind-friendly colormaps for figure (also used in the `.tif` images if selected)
+  <li> Checkbox `Colorblind-friendly`: if selected, uses colorblind-friendly colormaps for figure (also used in the `.tif` images if selected) </li>
   
-  * Spinners for the number of pixels separating sticks on stick maps: `vertical` = number of pixels separating sticks vertically, `horizontal` = number of pixels separating sticks horizontally (i.e., 1 means every pixel, 2 means every other pixel, etc...); the spinners apply directly to open stick figures
+  <li> Spinners for the number of pixels separating sticks on stick maps: `vertical` = number of pixels separating sticks vertically, `horizontal` = number of pixels separating sticks horizontally (i.e., 1 means every pixel, 2 means every other pixel, etc...); the spinners apply directly to open stick figures </li>
   
-  * Spinner for the number of bins used in histograms (default=60)
+  <li> Spinner for the number of bins used in histograms (default=60) </li>
 
-  * Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/crop.png" alt=" " align="center" width="30"/>: click to open the Crop Manager. Enter the x-range (xlim) and y-range (ylim) and then click `Crop` for cropping figures; or click `Get` to get the x-range and y-range of the active figure; click on 'Create ROI' to create a rectangular ROI with the set limit on the active figure; the values are also the ones used in the saved animated gif (see `Save output`). Click on `Reset` to go back to the original x-range and y-range.
-  
+  <li> Button <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/crop_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/crop.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/crop.png">
+</picture>: click to open the Crop Manager. Enter the x-range (xlim) and y-range (ylim) and then click `Crop` for cropping figures; or click `Get` to get the x-range and y-range of the active figure; click on 'Create ROI' to create a rectangular ROI with the set limit on the active figure; the values are also the ones used in the saved animated gif (see `Save output`). Click on `Reset` to go back to the original x-range and y-range. </li>
+</ul>
 
 ***
 
 ## Miscellaneous tools
-* Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/query_stats.png" alt=" " align="center" width="30"/>: Click this button to visualize the accuracy of the fitting per pixel. The selection of the pixel is done on the composite figure of &rho;. 
+<ul>
+<li> Button <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/query_stats_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/query_stats.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/query_stats.png">
+</picture>: Click this button to visualize the accuracy of the fitting per pixel. The selection of the pixel is done on the composite figure of &rho;. </li>
 
-* Button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/merge.png" alt=" " align="center" width="30"/>: Click this button to merge the histograms of the variables selected in the Variables table. Select the folder containing the `.mat` files to be concatenated. 
+<li> Button <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/merge_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/merge.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/merge.png">
+</picture>: Click this button to merge the histograms of the variables selected in the Variables table. Select the folder containing the `.mat` files to be concatenated. </li>
 
- * Checkbox `per ROI`: if selected, the results are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. 
+<li> Checkbox `per ROI`: if selected, the results are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. </li>
+</ul>
 
 ***
 
@@ -51,5 +66,9 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   Note that the stem (i.e., filename without the extension) of the saved files is the stem of the analyzed polar stack. If the same polar stack is used for multiple analyses, the data are appended in the same MS Excel file.
   Using the option menu `Figures`, select the format of the figures to be saved (as selected in the Figures table for the variables selected in the Variables table). Possible formats are `.pdf` (default), `.png`, `.jpeg`, `.tif` and `.pyfig` (for later use in `Open figure`). 
 
- * <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png" alt=" " align="center" width="30"/> reinitializes the [`Show/Save`](#figures) and [`Variables`](#variables) tables.
+<p> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/delete_forever_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/delete_forever.png">
+</picture> reinitializes the [`Show/Save`](#figures) and [`Variables`](#variables) tables. </p>
 
