@@ -23,7 +23,11 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/photo_fill_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png">
-</picture> or light <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo.png" alt=" " align="center" width="30"/> mode can be selected for the background. </li>
+</picture> or light <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/photo_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo.png">
+</picture> mode can be selected for the background. </li>
 
  <li> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/open_in_new_w.png" alt=" " align="center" width="30">
@@ -35,5 +39,9 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/multiline_chart_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png">
-</picture> Click the (orange) button <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png" alt=" " align="center" width="30"/> to open a window for the determination of the edges of the thresholded image (click 'Compute') as displayed in the <a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask"> Thresholding/Mask</a> tab, or the contours of the dowloaded image (click 'Download'); see <a href="https://github.com/cchandre/Polarimetry/wiki/edge-detection"> Edge detection</a> for more details </li>
+</picture> Click the (orange) button <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/multiline_chart_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png">
+</picture> to open a window for the determination of the edges of the thresholded image (click 'Compute') as displayed in the <a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask"> Thresholding/Mask</a> tab, or the contours of the dowloaded image (click 'Download'); see <a href="https://github.com/cchandre/Polarimetry/wiki/edge-detection"> Edge detection</a> for more details </li>
 </ul>
