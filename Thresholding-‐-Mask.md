@@ -14,9 +14,9 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
   The component of the image below the intensity threshold can be visualized in transparency using the `Transparency` slider. The selected transparency does not affect the analysis. </li>
 
   <li> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/palette_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/colorize_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/colorize.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/colorize.png">
 </picture> click this button to change the colormaps used in the thresholded image ('hot' or 'gray'). </li>
 
  <li> For improved visualization, a dark <picture>
