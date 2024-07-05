@@ -3,7 +3,7 @@ When the selected method of analysis is `4POLAR 2D` or `4POLAR 3D`, an image reg
 
 Two options: 
   * The registration has already been performed, so load the registration file (`*.pyreg` file containing the geometric transformation). Click 'Load'. 
-  * Otherwise, the registration is performed with a beads image file (`*.tif` file) and a whitelight image file (named `Whitelight.tif`). The two files need to be in the same folder. Click 'Perform'. A figure displays the resulting registration: If this registration is satisfactory, click 'Validate'. If it is satisfactory and you want to save it (to skip performing this registration in future analysis), click 'Save'. 
+  * Otherwise, the registration is performed with a beads image file (`*.tif` file) and a whitelight image file (named `Whitelight.tif`). The two files need to be in the same folder. Click 'Perform'. A figure displays the resulting registration: If this registration is satisfactory, click 'Validate'. If it is satisfactory and you want to save it (to skip performing this registration in future analysis), click 'Save'. A `.pyreg` file is created in the same folder as the beads and whitelight files. 
 
 If the registration is unsuccessful or unsatisfactory, the parameters of the SIFT method can be changed. Click 'Change', and a window appear with the [parameters](#parameters) to change. Click 'Perform' to redo the registration. If at any stage, you want to abort registration, click 'Cancel'. A new registration can be initiated by selecting '4POLAR 2D' or '4POLAR 3D' as the method of analysis.
 
