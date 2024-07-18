@@ -22,4 +22,6 @@
 
 Tutorials
 
+[Colorbars](https://github.com/cchandre/Polarimetry/wiki/colorbars)
+
 [About PyPOLAR](https://github.com/cchandre/Polarimetry/wiki/About-pypolar)
