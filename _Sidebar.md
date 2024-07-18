@@ -20,6 +20,8 @@
 
 [Edge detection](https://github.com/cchandre/Polarimetry/wiki/edge-detection)
 
+[Dark value](https://github.com/cchandre/Polarimetry/wiki/dark-value)
+
 Tutorials
 
 [Colorbars](https://github.com/cchandre/Polarimetry/wiki/colorbars)
