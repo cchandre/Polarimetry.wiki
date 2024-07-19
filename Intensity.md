@@ -3,6 +3,9 @@
 **or Dark value tab?**
 
 Information on the Navigation toolbar can be found [here](https://github.com/cchandre/Polarimetry/wiki/navigation-toolbar).
+
+**There is no "Navigation toolbar" tab on the right column of the wiki.**
+
 <ul>
   <li><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/contrast_w.png" alt=" " align="center" width="30">
