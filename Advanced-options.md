@@ -73,3 +73,5 @@ For more information on binning, click [here](https://en.wikipedia.org/wiki/Pixe
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/removal.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/removal.png">
 </picture>. Third, choose the value `Factor` (between 0 and 1) for the fraction of the mean intensity of the patch to be removed from the stack. The mean value over the selected patch weighted by the chosen factor is removed from the entire stack. The value `Removed intensity value` which is subtracted from the stack is indicated in the lower part of the panel. </p>
+
+**bin instead of patch?**
