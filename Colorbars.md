@@ -13,16 +13,16 @@ The Jupyter notebook generates the colorbar which is used to display the data. E
 - The colormap for &eta; is `plasma`.   
 
 The options for the displayed colorbar are:
-- colorbar type: 'horizontal' (for all variables), 'vertical' (for all variables), 'polar90' (for &eta;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>) and 'polar180' (for &rho;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>)
-- edge color: 'k' (black), 'w' (white), or any other color to be entered manually (see [matplotlib documentation](https://matplotlib.org/stable/gallery/color/named_colors.html) for more a complete list)
-- label side: 'none' (for no labels displayed), 'right' or 'left' (for vertical colorbars), 'top' or 'bottom' (for horizontal colorbars)
-- colorblind: True or False; use the colorblind-friendly colormap if True
-- number of ticks: number of ticks and labels to be used on the colorbar
-- figure size: size of the figure to be displayed (in inches)
-- aspect ratio: ratio between the largest side and the smallest side of the colorbar to be displayed
-- font size: size of the font for the tick labels
-- font: font used for the tick labels; possibilities include 'DejaVu Sans', 'DejaVu Sans Mono', 'Liberation Sans', 'Liberation Sans Narrow', 'STIXGeneral'
-- font style: style of the font to be used for the tick labels; possibilities are 'bold' and 'normal'
-- save extension: the colorbar is saved using the extension specified here; possibilities are '.tif' and '.png'; click the folder icon on the left side of the notebook to locate the file
-- resolution: resolution of the image saved in the file
+- **colorbar type:** 'horizontal' (for all variables), 'vertical' (for all variables), 'polar90' (for &eta;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>) and 'polar180' (for &rho;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>)
+- **edge color:** 'k' (black), 'w' (white), or any other color to be entered manually (see [matplotlib documentation](https://matplotlib.org/stable/gallery/color/named_colors.html) for more a complete list)
+- **label side:** 'none' (for no labels displayed), 'right' or 'left' (for vertical colorbars), 'top' or 'bottom' (for horizontal colorbars)
+- **colorblind:** True or False; use the colorblind-friendly colormap if True
+- **number of ticks:** number of ticks and labels to be used on the colorbar
+- **figure size:** size of the figure to be displayed (in inches)
+- **aspect ratio:** ratio between the largest side and the smallest side of the colorbar to be displayed
+- **font size:** size of the font for the tick labels
+- **font:** font used for the tick labels; possibilities include 'DejaVu Sans', 'DejaVu Sans Mono', 'Liberation Sans', 'Liberation Sans Narrow', 'STIXGeneral'
+- **font style:** style of the font to be used for the tick labels; possibilities are 'bold' and 'normal'
+- **save extension:** the colorbar is saved using the extension specified here; possibilities are '.tif' and '.png'; click the folder icon on the left side of the notebook to locate the file
+- **resolution:** resolution of the image saved in the file
 
