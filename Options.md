@@ -31,6 +31,8 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
 <ul>
   <li> Checkbox `Axes on figures`: if selected, the pixel numbers on the axes of each figure is displayed (also visible on the `.tif` images if selected) </li>
   
+**..also visible on the figure images if saved..? same for next two**
+
   <li> Checkbox `Colorbar on figures`: if selected, the colorbar of each composite or stick figure is displayed (also visible on the `.tif` images if selected) </li>
   
   <li> Checkbox `Colorblind-friendly`: if selected, uses colorblind-friendly colormaps for figure (also used in the `.tif` images if selected) </li>
