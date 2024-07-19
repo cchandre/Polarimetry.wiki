@@ -67,13 +67,9 @@ For more information on `.pyfig` files, click <a href="./options/#save-output"> 
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/roi_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png">
-</picture> select one of several region(s) of interest (ROI) </h2>
-
-**Instead of Select, say "Draw" one or multiple regions of interest (ROI)**
+</picture> add one or multiple region(s) of interest (ROI) </h2>
 
 Click ‘Add ROI’. This selection is made on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
-
-**There is no "details on ROIs" tab to choose on the right column of the wiki.**
 
 For polygon-shaped ROIs, click successively the left mouse button.  
 For freeform ROIs, click continuously the right mouse button.  
