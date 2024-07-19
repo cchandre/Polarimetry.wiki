@@ -17,6 +17,7 @@ The Jupyter notebook generates the colorbar which is used to display the data. E
 The options for the displayed colorbar are:
 - **colorbar type:** 'horizontal' (for all variables), 'vertical' (for all variables), 'polar90' (for &eta;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>) and 'polar180' (for &rho;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>)
 - **edge color:** 'k' (black), 'w' (white), or any other color to be entered manually (see [matplotlib documentation](https://matplotlib.org/stable/gallery/color/named_colors.html) for more a complete list)
+**color instead of edge color**
 - **label side:** 'none' (for no labels displayed), 'right' or 'left' (for vertical colorbars), 'top' or 'bottom' (for horizontal colorbars)
 - **colorblind:** True or False; use the colorblind-friendly colormap if True
 - **number of ticks:** number of ticks and labels to be used on the colorbar
