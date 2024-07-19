@@ -23,6 +23,8 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
 
   The format of the figures to be saved is selected using the option menu in the frame [`Save output`](#save-output). 
   
+**Move up this last sentence to the figures description at the end.**
+
 ***
 
 ## Preferences
