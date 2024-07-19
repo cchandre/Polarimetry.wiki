@@ -38,7 +38,7 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
 </picture> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis </li>
 </ul>
 
-For more information on `.pyfig` files, click [here](./options/#save-outputs)
+For more information on `.pyfig` files, click [here](./options/#save-output)
 
 *** 
 
