@@ -49,7 +49,7 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/multiline_chart_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png">
-</picture> to open a window for the determination of the edges of the thresholded image (click 'Compute') as displayed in the <a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask"> Thresholding/Mask</a> tab, or the contours of the dowloaded image (click 'Download'); see <a href="https://github.com/cchandre/Polarimetry/wiki/edge-detection"> Edge detection</a> for more details </li>
+</picture> to open a window for the determination of the edges of the thresholded image (click 'Compute') as displayed in the <a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask"> Thresholding/Mask</a> tab. Alternatively, if the contours have been produced independently, click 'Download', and select a mask which will be used for the edge detection. For more details, see <a href="https://github.com/cchandre/Polarimetry/wiki/edge-detection"> Edge detection</a> </li>
 </ul>
 
 **not clear between download and compute, rephrase?**
