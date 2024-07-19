@@ -14,7 +14,8 @@ The ROI Manager helps you edit, select, tag and save [regions of interest (ROI)]
  - `delete`: select the ROIs to be permanently deleted (then click the button `Delete` to actually delete them and update the table and images).
  - (for versions < 2.5) Button `Commit`: click this button to commit the changes made to the labels of the ROIs (names, groups and selection).
 **remove the Commit info?**
- - Button `Save`: save the information on all the ROIs as a binary `.pyroi` file.
+ - Button `Save`: save the information on all the ROIs as a binary `.pyroi` file. **Mention that this takes into account the associated thresholding intensity per ROI.**
+**Also mention (probably in the Thresholding tab info) that when doing both ROI and intensity, one has to do first intensity then ROI!**
  - Button `Load`: load the ROIs from a binary `.pyroi` file.
  - Button `Delete`: permanently deletes all the ROIs selected in `delete`; ROIs are renumbered in the ROI Manager and in the intensity and thresholding/mask images.
 
