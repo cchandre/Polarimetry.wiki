@@ -68,7 +68,7 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   Note that the stem (i.e., filename without the extension) of the saved files is the stem of the analyzed polar stack. If the same polar stack is used for multiple analyses, the data are appended in the same MS Excel file.
   Using the option menu `Figures`, select the format of the figures to be saved (as selected in the Figures table for the variables selected in the Variables table). Possible formats are `.pdf` (default), `.png`, `.jpeg`, `.tif` and `.pyfig` (for later use in `Open figure`). 
 
-'.pyfig' files are PyPOLAR files storing (as a pickled file) all information on the produced figures during an analysis. This is used for minor changes in the layout of the produced figures without redoing the analysis from scratch. 
+`.pyfig` files are PyPOLAR files storing (as a pickled file) all information on the produced figures during an analysis. This is used for minor changes in the layout of the produced figures (such as zooming, cropping, removing axes, changing colormaps, removing colorbars...)  without redoing the analysis from scratch. 
 
 <p> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/palette_w.png" alt=" " align="center" width="30">
