@@ -21,7 +21,7 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/square.png">
 </picture> displays the angle (in deg) and the length (in number of pixels) of the segment selected on the intensity image. The angle is defined counter-clockwise in the field of view (see <a href="https://github.com/cchandre/Polarimetry/wiki/options"> Options</a> tab). Click the left mouse button to select this segment. In order to display the distance in &mu;m, enter the length of a pixel in nm in the entry box right below.</li>
 
-instead: "Angle orientation" tab?
+**instead: "Angle orientation" tab?**
 
 </ul>
 
