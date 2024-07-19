@@ -13,6 +13,8 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/contrast.png">
 </picture> The contrast can be adjusted with the contrast slider on the right hand side of the tab. This value of the contrast will be used in the intensity images in the figures. </li>
 
+**but does not affect the analysis itself.**
+
   <li><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/square_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/square.png"  alt=" " align="center" width="30">
