@@ -58,11 +58,7 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/merge.png">
 </picture>: Click this button to merge the histograms of the variables selected in the Variables table. Select the folder containing the `.mat` files to be concatenated. </li>
 
-<li> Checkbox `per ROI`: if selected, the results are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. </li>
-
-**...the results, in histograms and in the excel files, are displayed...**
-
-**mention that it acts interactively on displayed histograms of grouped ROIs to convert them to histograms per ROI and vice versa**
+<li> Checkbox `per ROI`: if ticked, the results in histograms and in the excel files are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. It acts interactively on displayed histograms of grouped ROIs to convert them to histograms per ROI and vice versa. </li>
 
 </ul>
 
@@ -74,7 +70,7 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   Note that the stem (i.e., filename without the extension) of the saved files is the stem of the analyzed polar stack. If the same polar stack is used for multiple analyses, the data are appended in the same MS Excel file.
   Using the option menu `Figures`, select the format of the figures to be saved (as selected in the Figures table for the variables selected in the Variables table). Possible formats are `.pdf` (default), `.png`, `.jpeg`, `.tif` and `.pyfig` (for later use in `Open figure`). 
 
-**EXPLAIN what the pyfig file is and why this can be useful to use**
+'.pyfig' files are PyPOLAR files storing (as a pickled file) all information on the produced figures during an analysis. This is used for minor changes in the layout of the produced figures without redoing the analysis from scratch. 
 
 <p> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/palette_w.png" alt=" " align="center" width="30">
