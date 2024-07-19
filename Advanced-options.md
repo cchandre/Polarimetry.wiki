@@ -44,6 +44,8 @@ Click the button <picture>
 For 4POLAR: The upper drop down menu lists all the calibration data included in the app. If the calibration data to be used is not in the list, select `other` and download the appropriate calibration data. The calibration data is a `.txt` file with a name of the type `Calib*.txt` containing a 4x3 matrix for `4POLAR 2D` (see [template](https://github.com/cchandre/Polarimetry/blob/master/pypolar/calibration/Calib_th_2D.txt)) or a 4x4 matrix for `4POLAR 3D` (see [template](https://github.com/cchandre/Polarimetry/blob/master/pypolar/calibration/Calib_th_3D.txt)). The name of the calibration data used in the analysis is displayed on the lower part of the panel.
 Select the distribution of the polarization angles (0&deg;, 45&deg;, 90&deg;, 135&deg;) using the lower drop down menu: UL (upper left), UR (upper right), LR (lower right) and LL (lower left). The choice of distribution is saved in the MS Excel file (see `Save output` in the [Options](https://github.com/cchandre/Polarimetry/wiki/options) tab).
 
+**no dropdown menu currently for 4 POLAR right?**
+
 ***
 
 ## Binning
