@@ -1,2 +1,28 @@
-Options to display colorbars on the Jupyter notebook
+<p> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/palette_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png">
+</picture> click this button to open a Jupyter notebook  to visualize and customize the colorbars used in PyPOLAR. This Jupyter notebook can be found <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing"> here</a>. </p>
+
+The Jupyter notebook generates the colorbar which is used to display the data. Each variable (see [Polarimetry methods](./polarimetry-methods) for more details) has two associated colormaps, the main one and the colorblind-friendly one. 
+
+- The colormap for orientation angles &rho;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>, is `hsv` (and `colorwheel` from [Colorcet](https://colorcet.holoviz.org/) for colorblind-friendly visualization). 
+
+- The colormap for &psi;, S<sub>2</sub>, S<sub>4</sub>, S<sub>SHG</sub> is `jet` (and `viridis` for colorblind-friendly visualization). 
+
+- The colormap for &eta; is `plasma`.   
+
+The options for the displayed colorbar are:
+- colorbar type: 'horizontal' (for all variables), 'vertical' (for all variables), 'polar90' (for &eta;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>) and 'polar180' (for &rho;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>)
+- edge color: 'k' (black), 'w' (white), or any other color to be entered manually (see [matplotlib documentation](https://matplotlib.org/stable/gallery/color/named_colors.html) for more a complete list)
+- label side: 'none' (for no labels displayed), 'right' or 'left' (for vertical colorbars), 'top' or 'bottom' (for horizontal colorbars)
+- colorblind: True or False; use the colorblind-friendly colormap if True
+- number of ticks: number of ticks and labels to be used on the colorbar
+- figure size: size of the figure to be displayed (in inches)
+- aspect ratio: ratio between the largest side and the smallest side of the colorbar to be displayed
+- font size: size of the font for the tick labels
+- font: font used for the tick labels; possibilities include 'DejaVu Sans', 'DejaVu Sans Mono', 'Liberation Sans', 'Liberation Sans Narrow', 'STIXGeneral'
+- font style: style of the font to be used for the tick labels; possibilities are 'bold' and 'normal'
+- save extension: the colorbar is saved using the extension specified here; possibilities are '.tif' and '.png'; click the folder icon on the left side of the notebook to locate the file
+- resolution: resolution of the image saved in the file
 
