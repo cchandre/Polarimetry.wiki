@@ -7,9 +7,8 @@
   * `Histogram` displays the histograms of the selected variables *C*. NB: the histograms for the variables *&rho;* (for all methods) and *&eta;* (for `4POLAR 3D`) are displayed as polar histograms
   * `Intensity` image displays the intensity image of the [Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity) tab with the applied contrast and the selected numbered ROIs
 
-Check the boxes in the Show column for the figure types to be displayed, and in the Save column for the figures to be saved (as `.tif` files)
+Check the boxes in the Show column for the figure types to be displayed, and in the Save column for the figures to be saved. The format of the figures to be saved is selected using the option menu in the frame [`Save output`](#save-output). 
 
-**we have the option of different file types, pdf, tif etc**
 
 ***
 
@@ -17,25 +16,18 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
 
   The `Variables` table lists all the possible variables *C*. Check the boxes for the variables *C* to be displayed and/or saved in the analysis. See the list of variables for each polarimetry method [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods). The second and third columns display the minimum and maximum values of the variables used for the colorbars of histograms and composite and stick maps. These elements are editable (except for &rho;) if the switch is selected.
   
-  The colormaps for each variable is detailed [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods).  
-
-**..are detailed..**
-
-  The format of the figures to be saved is selected using the option menu in the frame [`Save output`](#save-output). 
-  
-**Move up this last sentence to the figures description at the end.**
+  The colormaps for each variable are detailed [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods).  
+ 
 
 ***
 
 ## Preferences
 <ul>
-  <li> Checkbox `Axes on figures`: if selected, the pixel numbers on the axes of each figure is displayed (also visible on the `.tif` images if selected) </li>
-  
-**..also visible on the figure images if saved..? same for next two**
+  <li> Checkbox `Axes on figures`: if ticked, the pixel numbers on the axes of each figure are displayed on the showed or saved figure images </li>
 
-  <li> Checkbox `Colorbar on figures`: if selected, the colorbar of each composite or stick figure is displayed (also visible on the `.tif` images if selected) </li>
+  <li> Checkbox `Colorbar on figures`: if ticked, the colorbar of each composite or stick figure is displayed on the showed or saved figure images </li>
   
-  <li> Checkbox `Colorblind-friendly`: if selected, uses colorblind-friendly colormaps for figure (also used in the `.tif` images if selected) </li>
+  <li> Checkbox `Colorblind-friendly`: if ticked, uses colorblind-friendly colormaps on the showed or saved figure images </li>
   
   <li> Spinners for the number of pixels separating sticks on stick maps: `vertical` = number of pixels separating sticks vertically, `horizontal` = number of pixels separating sticks horizontally (i.e., 1 means every pixel, 2 means every other pixel, etc...); the spinners apply directly to open stick figures </li>
   
