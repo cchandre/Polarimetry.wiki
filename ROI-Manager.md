@@ -7,7 +7,7 @@ The ROI Manager helps you edit, select, tag and save [regions of interest (ROI)]
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png">
 </picture> to open the ROI Manager. </p>
     
- - `ROI`: displays the index of the ROI, as displayed in the intensity and thresholding/mask images.
+ - `ROI`: displays the index of the ROI, as displayed in the intensity and thresholding/mask images **and saved in the MS Excel**.
  - `name`: to be entered by the user as a tag of the specific ROI; it will be saved in the MS Excel.
  - `group `: to be entered by the user as a tag of the specific group the ROI belongs to; it will be saved in the MS Excel.
  - `select`: select the ROIs to be considered in the analysis.
