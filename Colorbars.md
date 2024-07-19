@@ -4,6 +4,8 @@
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png">
 </picture> click this button to open a Jupyter notebook (hosted in Google Colab) to visualize and customize the colorbars used in PyPOLAR. This Jupyter notebook can be found <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing"> here</a>. </p>
 
+**customize and save**
+
 The Jupyter notebook generates the colorbar which is used to display the data. Each variable (see [Polarimetry methods](./polarimetry-methods) for more details) has two associated colormaps, the main one and the colorblind-friendly one. 
 
 - The colormap for orientation angles &rho;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>, is `hsv` (and `colorwheel` from [Colorcet](https://colorcet.holoviz.org/) for colorblind-friendly visualization). 
