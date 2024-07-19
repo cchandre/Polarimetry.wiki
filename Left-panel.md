@@ -70,6 +70,7 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
 </picture> select one of several region(s) of interest (ROI) </h2>
 
 **Instead of Select, say "Draw" one or multiple regions of interest (ROI)**
+**There is no "ROI" bullet to choose on the right column of the wiki.**
 
 Click ‘Add ROI’. This selection is made on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
 
