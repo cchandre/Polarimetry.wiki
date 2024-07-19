@@ -40,8 +40,6 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
 </picture>: click to open the Crop Manager. Enter the x-range (xlim) and y-range (ylim) and then click `Crop` for cropping figures; or click `Get` to get the x-range and y-range of the active figure; click on 'Create ROI' to create a rectangular ROI with the set limit on the active figure; the values are also the ones used in the saved animated gif (see `Save output`). Click on `Reset` to go back to the original x-range and y-range. </li>
 </ul>
 
-**confirm for animated gif**
-
 ***
 
 ## Miscellaneous tools
