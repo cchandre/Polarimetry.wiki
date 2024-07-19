@@ -4,6 +4,8 @@
 
 Information on the Navigation toolbar can be found [here](https://github.com/cchandre/Polarimetry/wiki/navigation-toolbar).
 
+**no tab for Navigation toolbar**
+
   The value of `ILow` can be modified with the `ILow` slider. The entry box displays the selected `ILow` which can also be entered manually. The value of `ILow` used for the analysis is saved in the MS Excel file (see `Save output` in [Options](#options-tab) tab).
 
 <ul>
