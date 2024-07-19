@@ -1,7 +1,7 @@
 ## Dark
 
 
-The dark signal can be calculated automatically or experimentally. The defaults is the automatic calculation which is displayed as the `Calculated dark value`. The experimentally calculated dark value can be entered in the `Used dark value` entry box by activating the toggle. For `1PF`, the minimum possible value is 480.
+The dark signal can be calculated automatically or experimentally. The default is the automatic calculation which is displayed as the `Calculated dark value`. The experimentally calculated dark value can be entered in the `Used dark value` entry box by activating the toggle. For `1PF`, the minimum possible value is 480.
 
 For more details on the dark value calculation and recommendations, click [here](./dark-value)
 
