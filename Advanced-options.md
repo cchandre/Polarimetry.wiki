@@ -3,8 +3,6 @@
 
 The dark signal can be calculated automatically or experimentally. The default is the automatic calculation which is displayed as the `Calculated dark value`. The experimentally calculated dark value can be entered in the `Used dark value` entry box by activating the Dark toggle. For `1PF`, the minimum possible value is 480.
 
-**switch instead of toggle?**
-
 For more details on the dark value calculation and recommendations, click [here](./dark-value)
 
 
@@ -13,9 +11,7 @@ For more details on the dark value calculation and recommendations, click [here]
 
 ## Polarization
 <ul>
-<li> The value of the offset angle used in the analysis is indicated. This angle (in degrees) is measured according to the convention mentioned in the <a href="https://github.com/cchandre/Polarimetry/wiki/options"> Options tab </a>. In order to manually change this value, the switch should be set to 'On'. </li>
-
-**activated or set to 'On'? see to homogenize**
+<li> The value of the offset angle used in the analysis is indicated. This angle (in degrees) is measured according to the convention mentioned in the <a href="https://github.com/cchandre/Polarimetry/wiki/options"> Options tab </a>. In order to manually change this value, activate the toggle. </li>
 
 <li> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/clockwise_w.png" alt=" " align="center" width="30">
