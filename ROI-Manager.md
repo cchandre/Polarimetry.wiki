@@ -13,7 +13,6 @@ The ROI Manager helps you edit, select, tag and save [regions of interest (ROI)]
  - `select`: select the ROIs to be considered in the analysis.
  - `delete`: select the ROIs to be permanently deleted (then click the button `Delete` to actually delete them and update the table and images).
  - Button `Save`: save the information on all the ROIs as a binary `.pyroi` file. The saved ROIs also contain the associated thresholding intensity for each ROI.
-**Also mention (probably in the Thresholding tab info) that when doing both ROI and intensity, one has to do first intensity then ROI!**
  - Button `Load`: load the ROIs from a binary `.pyroi` file.
  - Button `Delete`: permanently deletes all the ROIs selected in `delete`; ROIs are renumbered in the ROI Manager and in the intensity and thresholding/mask images.
 
