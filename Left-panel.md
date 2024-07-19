@@ -35,10 +35,12 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/imagesmode_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/imagesmode.png">
-</picture> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis </li>
+</picture> `Open figure`: select a `.pyfig` pickled file saved from a previous PyPOLAR analysis
+For more information on `.pyfig` files, click <a href="./options/#save-output"> here]</a>
+ </li>
 </ul>
 
-For more information on `.pyfig` files, click [here](./options/#save-output)
+
 
 *** 
 
