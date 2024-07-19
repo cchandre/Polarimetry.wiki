@@ -67,6 +67,11 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
 </picture>: Click this button to merge the histograms of the variables selected in the Variables table. Select the folder containing the `.mat` files to be concatenated. </li>
 
 <li> Checkbox `per ROI`: if selected, the results are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. </li>
+
+**...the results, in histograms and in the excel files, are displayed...**
+
+**mention that it acts interactively on displayed histograms of grouped ROIs to convert them to histograms per ROI and vice versa**
+
 </ul>
 
 ***
