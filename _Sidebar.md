@@ -10,6 +10,8 @@
 
 <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Advanced](https://github.com/cchandre/Polarimetry/wiki/Advanced-options)
 
+[Regions of interest (ROI)](./region-of-interest-roi)
+
 [ROI Manager](https://github.com/cchandre/Polarimetry/wiki/ROI-Manager)
 
 [Polarimetry methods](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
