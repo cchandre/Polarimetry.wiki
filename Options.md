@@ -9,6 +9,8 @@
 
 Check the boxes in the Show column for the figure types to be displayed, and in the Save column for the figures to be saved (as `.tif` files)
 
+**we have the option of different file types, pdf, tif etc**
+
 ***
 
 ## Variables
