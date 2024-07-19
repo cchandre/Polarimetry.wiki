@@ -1,6 +1,6 @@
 ## Dark
 
-The `Used dark value` indicated in the entry box is the value used in the analysis to remove the dark signal from the stack. The default is the `Calculated dark value` indicated above the entry box. To change it, activate the toggle and enter the chosen value in the entry box. For `1PF`, the minimum possible value is 480.
+The `Used dark value` indicated in the entry box is the value used in the analysis to remove the dark signal from the stack. The default is the `Calculated dark value` indicated below the entry box. To change it, activate the toggle and enter the chosen value in the entry box. For `1PF`, the minimum possible value is 480.
 
 For more details on the dark value calculation and recommendations, click [here](./dark-value)
 
