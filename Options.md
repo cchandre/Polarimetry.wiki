@@ -70,7 +70,7 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/palette_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png">
-</picture> click this button to open a Jupyter notebook  to visualize and customize the colorbars used in PyPOLAR. This Jupyter notebook can be found <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing"> here</a>. For more details on this Jupyter notebook, click [here](./colorbars) </p>
+</picture> click this button to open a Jupyter notebook  to visualize and customize the colorbars used in PyPOLAR. This Jupyter notebook can be found <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing"> here</a>. For more details on this Jupyter notebook, click <a href='./colorbars'> here</a> </p>
 
 <p> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/delete_forever_w.png" alt=" " align="center" width="30">
