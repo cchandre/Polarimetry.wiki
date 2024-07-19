@@ -53,6 +53,8 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
 - `Mask (manual)`: a binary segmentation mask is applied to the analysis; the name of the segmentation mask has to be identical to the one of the stack with a `.png` extension  
 - `Mask (auto)`: batch analysis, similar to `Thresholding (auto)` but with a segmentation mask applied to each stack   
 
+**MENTION that the mask files have to be placed in the same folder as the data**
+
 <p>For `Thresholding (auto)` and `Mask (auto)`, the menu icon is changed to <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/build_fill_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/build_fill.png"  alt=" " align="center" width="30">
