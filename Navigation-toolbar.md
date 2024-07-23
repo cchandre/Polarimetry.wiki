@@ -29,7 +29,7 @@ This button has two modes: pan and zoom. Click the Pan/Zoom button to activate p
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/zoom.png">
 </picture> Zoom-to-Rectangle button
 
-Put your mouse somewhere over an axes and press a mouse button. Define a rectangular region by dragging the mouse while holding the button to a new location. When using the left mouse button, the axes view limits will be zoomed to the defined region. When using the right mouse button, the axes view limits will be zoomed out, placing the original axes in the defined region. </li>
+Put your mouse somewhere over an axes and press a mouse button. Define a rectangular region by dragging the mouse while holding the button to a new location. When using the left mouse button, the axes view limits will be zoomed to the defined region. </li>
 
 <li> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/save_w.png" alt=" " align="center" width="30">
