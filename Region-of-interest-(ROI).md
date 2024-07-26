@@ -1,10 +1,10 @@
 A region of interest (ROI) is a closed area of an image in which you want to focus your image analysis. You can add as many ROIs as you want before starting the polarimetry analysis. ROIs can be polygon-shaped or freeform. 
 
-For managing ROI, open the <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager"> ROI Manager </a> by clicking <picture>
+<p> For managing ROI, open the <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager"> ROI Manager </a> by clicking <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/format_list_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png">
-</picture>
+</picture></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/roi_w.png" alt=" " align="center" width="30">
