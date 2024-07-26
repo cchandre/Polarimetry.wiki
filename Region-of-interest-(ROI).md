@@ -2,7 +2,11 @@ A region of interest (ROI) is a closed area of an image in which you want to foc
 
 For managing ROI, open the [ROI Manager](https://github.com/cchandre/Polarimetry/wiki/roi-manager)
 
-<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png" alt=" " width="30"/> Add ROI: select an ROI on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab. Each ROI, once confirmed, is numbered and displayed on the intensity image ([Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity) tab), on the thresholded image ([Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab) and in the [ROI Manager](https://github.com/cchandre/Polarimetry/wiki/roi-manager). For each ROI, the thresholding needs to be done *before* drawing the ROI. 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/roi_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png">
+</picture> Add ROI: select an ROI on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab. Each ROI, once confirmed, is numbered and displayed on the intensity image ([Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity) tab), on the thresholded image ([Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab) and in the [ROI Manager](https://github.com/cchandre/Polarimetry/wiki/roi-manager). For each ROI, the thresholding needs to be done *before* drawing the ROI. 
 
 For polygon-shaped ROIs, click successively the left mouse button.  
 For freeform ROIs, click continuously the right mouse button.   
