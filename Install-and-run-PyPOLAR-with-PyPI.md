@@ -32,7 +32,7 @@ To be done each time you want to run PyPOLAR
 ```
 source pypolar_env/bin/activate
 
-python -c """
+python3 -c """
 from polarimetry import PyPOLAR
 PyPOLAR.main()
 """
