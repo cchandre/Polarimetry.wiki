@@ -1,4 +1,5 @@
-## Requirements for Installing Packages  
+## Requirements for Installing Packages
+From a Terminal window 
  - Ensure you can run Python from the command line
 ```
 python3 --version
