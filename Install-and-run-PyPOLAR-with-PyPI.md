@@ -7,7 +7,7 @@ From a Terminal window
 ```
 python --version
 ```
-If python is not installed on your computer or if the version is lower than 3.8, please install or upgrade to  new version of python. For a complete guide on how to do it, click [here](https://realpython.com/installing-python/)
+If Python is not installed on your computer or if the version is lower than 3.8, please install or upgrade to  new version of Python. For a complete guide on how to do it, click [here](https://realpython.com/installing-python/)
 
  - Ensure you can run pip from the command line
 ```
