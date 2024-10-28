@@ -15,13 +15,13 @@ python3 -m pip --version
 
 For more information about these requirements, click [here](https://packaging.python.org/en/latest/tutorials/installing-packages/)
 
-# Create a virtual environment  
+# Create a Python virtual environment  
 
 Run the following command once and for all on the computer where you want you to install PyPOLAR:
 ```bash
 python3 -m venv pypolar_env
 ```
-Once `pypolar_env` created, it serves as the environment where PyPOLAR will be able to run. If you want to know more about Python virtual environments, click [here](https://realpython.com/python-virtual-environments-a-primer/).
+Once `pypolar_env` created, it serves as the virtual environment where PyPOLAR will be able to run. If you want to know more about Python virtual environments, click [here](https://realpython.com/python-virtual-environments-a-primer/).
 
 # Installing PyPOLAR from PyPI
 
