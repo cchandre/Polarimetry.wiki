@@ -16,14 +16,16 @@ python3 -m pip --version
 For more information about these requirements, click [here](https://packaging.python.org/en/latest/tutorials/installing-packages/)
 
 ## Create a virtual environment  
-The following action has to be done once and for all:
+
+Run the following command once and for all on the computer where you want you to install PyPOLAR:
 ```
 python3 -m venv pypolar_env
 ```
-Once created, it serves as the environment where PyPOLAR will be able to run. If you want to know more about Python virtual environments, click [here](https://realpython.com/python-virtual-environments-a-primer/).
+Once `pypolar_env` created, it serves as the environment where PyPOLAR will be able to run. If you want to know more about Python virtual environments, click [here](https://realpython.com/python-virtual-environments-a-primer/).
 
 ## Installing PyPOLAR from PyPI
-The following action has to be done for each installation and upgrade of PyPOLAR:
+
+Run the following command for each installation and upgrade of PyPOLAR:
 ```
 source pypolar_env/bin/activate
 python3 -m pip install "Polarimetry"
@@ -36,7 +38,8 @@ python3 -m pip install "Polarimetry==XXX"
 where XXX is the version number, e.g., 2.6.4
 
 ## Run PyPOLAR  
-The following command has to be executed each time you want to run PyPOLAR
+
+Run the following command each time you want to use PyPOLAR
 ```
 source pypolar_env/bin/activate
 
