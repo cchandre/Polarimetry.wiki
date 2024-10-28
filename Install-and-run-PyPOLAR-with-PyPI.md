@@ -42,9 +42,5 @@ where XXX is the version number, e.g., 2.6.4
 Run the following command each time you want to use PyPOLAR
 ```bash
 source pypolar_env/bin/activate
-
-python3 -c """
-from polarimetry import PyPOLAR
-PyPOLAR.main()
-"""
+pypolar
 ```
