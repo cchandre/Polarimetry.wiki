@@ -1,4 +1,4 @@
-## Requirements for Installing Packages
+## Requirements for installing packages
 
  - Ensure you can run Python from the command line
 
