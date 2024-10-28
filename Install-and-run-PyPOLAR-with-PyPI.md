@@ -28,12 +28,12 @@ Once `pypolar_env` created, it serves as the environment where PyPOLAR will be a
 Run the following command for each installation and upgrade of PyPOLAR:
 ```bash
 source pypolar_env/bin/activate
-python3 -m pip install "Polarimetry"
+python3 -m pip install polarimetry
 ```
 For installing a specific version:
 ```bash
 source pypolar_env/bin/activate
-python3 -m pip install "Polarimetry==XXX"
+python3 -m pip install polarimetry==XXX
 ```
 where XXX is the version number, e.g., 2.6.4
 
