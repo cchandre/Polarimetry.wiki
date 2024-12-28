@@ -19,7 +19,9 @@
 ## `CARS`: coherent anti-Stokes Raman scattering 
 
    - variables: (&rho;, S<sub>2</sub>, S<sub>4</sub>)  
-   - defined as: given $\sqrt{I({\bf x},\alpha)}=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$ and $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi-\rho)$ where $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi({\bf x})={\rm atan2} \frac{b_4}{a_4}$
+   - defined as: given $\sqrt{I({\bf x},\alpha)}=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle,    
+        - $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$   
+        - $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi-\rho)$ where $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi({\bf x})={\rm atan2} \frac{b_4}{a_4}$
    - $\rho\in [0, 180^\circ[$ (orientation), $S_2\in [0, 1]$ and $S_4\in [-1, 1]$
    - reference: [J. Duboisset, P. Berto, P. Gasecka, F.Z. Bioud, P. Ferrand, H. Rigneault, S. Brasselet, *Molecular orientational order probed by coherent anti-Stokes Raman scattering (CARS) and stimulated Raman Scattering (SRS) microscopy: a spectral comparative study*, J. Phys. Chem. B 119, 3242–3249 (2015)](https://doi.org/10.1021/jp5113813)
 
@@ -29,7 +31,9 @@
 ## `SRS`: stimulated Raman scattering 
 
    - variables: (&rho;, S<sub>2</sub>, S<sub>4</sub>)  
-   - defined as: given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$ and $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi-\rho)$ where $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi({\bf x})={\rm atan2} \frac{b_4}{a_4}$
+   - defined as: given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, 
+        - $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$   
+        - $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi-\rho)$ where $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi({\bf x})={\rm atan2} \frac{b_4}{a_4}$
    - $\rho\in [0, 180^\circ[$ (orientation), $S_2\in [0, 1]$ and $S_4\in [-1, 1]$
    - reference: [J. Duboisset, P. Berto, P. Gasecka, F.Z. Bioud, P. Ferrand, H. Rigneault, S. Brasselet, *Molecular orientational order probed by coherent anti-Stokes Raman scattering (CARS) and stimulated Raman Scattering (SRS) microscopy: a spectral comparative study*, J. Phys. Chem. B 119, 3242–3249 (2015)](https://doi.org/10.1021/jp5113813)
 
@@ -38,9 +42,12 @@
 
 ## `SHG`: second-harmonic generation
 
-   - variables: (&rho;, S<sub>SHG</sub>)  
-   - defined as: given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle, $S_{\rm SHG}({\bf x})=-\frac{\sqrt{a_4^2+b_4^2}-\sqrt{a_2^2+b_2^2}}{2\left(\sqrt{a_4^2+b_4^2}+\sqrt{a_2^2+b_2^2}\right)}-0.65$ and $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$
-   - $\rho\in [0, 180^\circ[$ (orientation) and $S_{\rm SHG}\in [-1, 1]$
+   - variables: (&rho;, S<sub>SHG</sub>, S<sub>2</sub>, S<sub>4</sub>)  
+   - defined as: given $I({\bf x},\alpha)=a_0({\bf x})+a_2({\bf x}) \cos 2\alpha +b_2({\bf x}) \sin 2\alpha + a_4({\bf x}) \cos 4\alpha +b_4({\bf x}) \sin 4\alpha$ where ${\bf x}$ is the position of the pixel and $\alpha$ the polarization angle,   
+        - $S_2({\bf x})=3\frac{\sqrt{a_2^2+b_2^2}}{2a_0}$   
+        - $S_4({\bf x})=6\frac{\sqrt{a_4^2+b_4^2}}{a_0}\cos 4(\phi-\rho)$ where $\rho({\bf x})={\rm atan2} \frac{b_2}{a_2}$ and $\phi({\bf x})={\rm atan2} \frac{b_4}{a_4}$   
+        - $S_{\rm SHG}({\bf x})=-\frac{\sqrt{a_4^2+b_4^2}-\sqrt{a_2^2+b_2^2}}{2\left(\sqrt{a_4^2+b_4^2}+\sqrt{a_2^2+b_2^2}\right)}-0.65$    
+   - $\rho\in [0, 180^\circ[$ (orientation), $S_2\in [0, 1]$, $S_4\in [-1, 1]$ and $S_{\rm SHG}\in [-1, 1]$
 
 ***
 
