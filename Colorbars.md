@@ -28,6 +28,4 @@ The options for the displayed colorbar are:
 
 # [<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/fiji.svg" alt=" " width="50"/>](https://imagej.net/software/fiji/) Colormaps used in PyPOLAR for ImageJ 
 
-The colormaps used in PyPOLAR can be downloaded [here](https://github.com/cchandre/Polarimetry/blob/master/AdditionalFiles/LUT4ImageJ.zip) for their use as look-up tables in [ImageJ](https://imagej.net/software/fiji/)
-
-<a id="raw-url" href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/AdditionalFiles/LUT4ImageJ.zip">Download FILE</a>
+The colormaps used in PyPOLAR can be downloaded <a id="raw-url" href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/AdditionalFiles/LUT4ImageJ.zip">here</a> for their use as look-up tables in [ImageJ](https://imagej.net/software/fiji/).
