@@ -12,7 +12,9 @@ The Jupyter notebook generates the colorbar which is used to display the data. E
 
 - The colormap for &eta; is `plasma`.   
 
-<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/colorbars.jpg" alt=" " width="500"/>
+<div align="center">
+<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/colorbars.jpg" alt=" " width="500"/>  
+</div>
 
 The options for the displayed colorbar are:
 - **colorbar type:** 'horizontal' (for all variables), 'vertical' (for all variables), 'polar90' (for &eta;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>) and 'polar180' (for &rho;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>)
