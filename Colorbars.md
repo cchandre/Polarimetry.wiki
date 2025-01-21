@@ -35,3 +35,5 @@ The options for the displayed colorbar are:
 The colormaps used in PyPOLAR can be downloaded <a id="raw-url" href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/AdditionalFiles/LUT4ImageJ.zip">here</a> for their use as look-up tables in [ImageJ](https://imagej.net/software/fiji/).
 
 It should be noted that the first color of the LUTs used for displaying NaN (as for not assigned pixels) is black. 
+
+To apply the LUT to the composite image, open the .tif(ImageJ) file in ImageJ. Select the channel with the variable values and select the LUT of interest through File>Import>LUT. Then use the Image>Adjust>Brightness/Contrast window to set the display range to the min and max values used for analysis in PyPOLAR. To add the look-up tables (LUTs) to the LUT drop-down menu of the ImageJ toolbar, drag and drop the .lut files to the ImageJ\LUTs folder and restart ImageJ. 
