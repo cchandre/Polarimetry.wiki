@@ -4,7 +4,7 @@
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png">
 </picture> click this button to open a Jupyter notebook (hosted in Google Colab) to visualize, customize and save the colorbars used in PyPOLAR. This Jupyter notebook can be found <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing"> here</a>. </p>
 
-The Jupyter notebook generates the colorbar which is used to display the data. Each variable (see [Polarimetry methods](./polarimetry-methods) for more details) has two associated colormaps, the main one and the colorblind-friendly one. 
+The Jupyter notebook generates the colorbar which is used to display the data. Each variable (see [Polarimetry methods](./polarimetry-methods) for more details) has two associated colormaps, the main (default) one and the colorblind-friendly one. 
 
 - The colormap for orientation angles &rho;, &rho;<sub>contour</sub> and &rho;<sub>angle</sub>, is `hsv` (and `colorwheel` from [Colorcet](https://colorcet.holoviz.org/) for colorblind-friendly visualization). 
 
@@ -36,4 +36,4 @@ The colormaps used in PyPOLAR can be downloaded <a id="raw-url" href="https://ra
 
 It should be noted that the first color of the LUTs used for displaying NaN (as for not assigned pixels) is black. 
 
-To apply the LUT to the composite image, open the .tif(ImageJ) file in ImageJ. Select the channel with the variable values and select the LUT of interest through File>Import>LUT. Then use the Image>Adjust>Brightness/Contrast window to set the display range to the min and max values used for analysis in PyPOLAR. To add the look-up tables (LUTs) to the LUT drop-down menu of the ImageJ toolbar, drag and drop the .lut files to the ImageJ\LUTs folder and restart ImageJ. 
+To apply the LUT to the composite image, open the `*_ImageJ.tif` file in ImageJ. Select the channel with the variable values and select the LUT of interest through `File`>`Import`>`LUT`. Then use the `Image`>`Adjust`>`Brightness/Contrast` window to set the display range to the min and max values used for analysis in PyPOLAR. To add the look-up tables (LUTs) to the LUT drop-down menu of the ImageJ toolbar, drag and drop the `.lut` files to the `ImageJ\LUTs` folder and restart ImageJ. 
