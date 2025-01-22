@@ -32,6 +32,8 @@ The options for the displayed colorbar are:
 
 # [<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/fiji.svg" alt=" " width="50"/>](https://imagej.net/software/fiji/) Colormaps used in PyPOLAR for ImageJ 
 
+The PyPOLAR `.tif(ImageJ)` format saves a composite image of the intensity image and the composite image.
+
 The colormaps used in PyPOLAR can be downloaded <a id="raw-url" href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/AdditionalFiles/LUT4ImageJ.zip">here</a> for their use as look-up tables in [ImageJ](https://imagej.net/software/fiji/).
 
 It should be noted that the first color of the LUTs used for displaying NaN (as for not assigned pixels) is black. 
