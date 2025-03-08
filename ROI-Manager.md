@@ -13,7 +13,7 @@ The ROI Manager helps you edit, select, tag and save [regions of interest (ROI)]
  - `select`: select the ROIs to be considered in the analysis
  - `delete`: select the ROIs to be permanently deleted (then click the button `Delete` to actually delete them and update the table and images)
  - Button `Save`: save the information on all the ROIs as a PyPOLAR ROI `.pyroi` file; the saved ROIs also contain the associated thresholding intensity for each ROI
- - Button `Load`: load the ROIs from a PyPOLAR ROI `.pyroi` file, or from an [ImageJ/Fiji](https://imagej.net/software/fiji/) ROI `.zip` or `.roi` file. For ROIs loaded from ImageJ, `label 1` is the name of the ROI in ImageJ and can be changed.
+ - Button `Load`: load the ROIs from a PyPOLAR ROI `.pyroi` file, or from an [ImageJ/Fiji](https://imagej.net/software/fiji/) ROI `.zip` or `.roi` file. For ROIs loaded from ImageJ, `label 1` is the name of the ROI in [ImageJ/Fiji](https://imagej.net/software/fiji/) and can be changed.
  - Button `Delete`: permanently deletes all the ROIs selected in `delete`; ROIs are renumbered in the ROI Manager and in the intensity and thresholding/mask images
 
 Use the toggle header to select or deselect all ROIs. 
