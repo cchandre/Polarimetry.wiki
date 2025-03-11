@@ -30,4 +30,6 @@ Tutorials
 
 [Colorbars](https://github.com/cchandre/Polarimetry/wiki/colorbars)
 
+[Publications using PyPOLAR](https://github.com/cchandre/Polarimetry/wiki/Publications)
+
 [About PyPOLAR](https://github.com/cchandre/Polarimetry/wiki/About-pypolar)
