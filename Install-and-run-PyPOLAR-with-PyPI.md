@@ -21,7 +21,7 @@ Run the following command once and for all on the computer where you want you to
 ```bash
 python3 -m venv pypolar_env
 ```
-Once `pypolar_env` created, it serves as the virtual environment where PyPOLAR will be able to run. If you want to know more about Python virtual environments, click [here](https://realpython.com/python-virtual-environments-a-primer/). For a summary with the main steps, click [here](https://github.com/cchandre/HamLorenz/wiki/Python-Virtual-Environment-Primer).
+Once `pypolar_env` created, it serves as the virtual environment where PyPOLAR will be able to run. If you want to know more about Python virtual environments, click [here](https://realpython.com/python-virtual-environments-a-primer/). For a summary with the main steps, click [here](https://github.com/cchandre/Polarimetry/wiki/Python-Virtual-Environment-Primer).
 
 # Installing PyPOLAR from PyPI
 
