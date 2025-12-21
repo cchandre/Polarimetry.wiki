@@ -37,7 +37,12 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/crop_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/crop.png"  alt=" " align="center" width="30">
   <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/crop.png">
-</picture>: click to open the Crop Manager. Enter the x-range (xlim) and y-range (ylim) and then click `Get` to get the x-range and y-range of the active figure; or click `Crop` for cropping figures according to the displayed xlim and ylim; or click `Resize` to resize all the figure windows to the same size as the active figure; or  click on 'Create ROI' to create a rectangular ROI with the set limit on the active figure; the values are also the ones used in the saved animated gif (see `Save output`). Click on `Reset` to go back to the original x-range and y-range. </li>
+</picture>: click to open the Crop Manager. Enter the x-range (xlim) and y-range (ylim)
+    - click `Get` to get the x-range and y-range of the active figure    
+    - click `Crop` for cropping figures according to the displayed xlim and ylim    
+    - click `Resize` to resize all the figure windows to the same size as the active figure    
+    - click on 'Create ROI' to create a rectangular ROI with the set limit on the active figure; the values are also the ones used in the saved animated gif (see `Save output`)    
+    - click on `Reset` to go back to the original x-range and y-range. </li>
 </ul>
 
 ***
