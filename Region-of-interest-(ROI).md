@@ -27,7 +27,7 @@ A **Region of Interest (ROI)** is a closed area within an image used to isolate 
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/roi_w.png">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/roi.png">
-      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/roi.png" valign="middle" width="25" alt="Add ROI Icon">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/roi.png" valign="middle" width="30" alt="Add ROI Icon">
     </picture>.
   </li>
 
