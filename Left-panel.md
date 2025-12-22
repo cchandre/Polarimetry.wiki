@@ -30,7 +30,7 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/folder_open_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/folder_open.png"  alt=" " align="center" width="30">
   <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/folder_open.png">
-</picture> <code>Open folder</code>: select a folder containing <code>.tiff</code> or <code>.tif</code> stack files </li>
+</picture> <code>Open folder</code>: select a folder containing <code>.tiff</code> or <code>.tif</code> stack files for batch analysis </li>
  <li><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/imagesmode_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/imagesmode.png"  alt=" " align="center" width="30">
