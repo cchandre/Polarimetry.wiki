@@ -2,12 +2,12 @@
 
 Edge detection identifies cell boundaries and contours where image brightness changes sharply. This allows for the analysis of molecular orientation relative to structural features.
 
-Open the module by clicking the 
+<p> Open the module by clicking the 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/multiline_chart_w.png">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/multiline_chart.png">
-  <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/multiline_chart.png" valign="middle" width="25">
-</picture> icon. The button remains **blue** while the module is active.
+  <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/multiline_chart.png" valign="middle" width="30">
+</picture> icon. The button remains **blue** while the module is active. </p>
 
 ### Computational Workflow
 
