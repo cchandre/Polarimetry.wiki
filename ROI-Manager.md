@@ -1,19 +1,31 @@
-The ROI Manager helps you edit, select, tag and save [regions of interest (ROI)](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI)) for a facilitated use of ROIs and for future uses. 
+The **ROI Manager** provides a centralized interface to edit, organize, tag, and export your [Regions of Interest (ROI)](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI)). Using the manager ensures that specific regions can be tracked accurately across different analysis sessions.
 
+<p> Open the manager by clicking the 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/format_list_w.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/format_list.png">
+  <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/format_list.png" valign="middle" width="30" alt="ROI Manager Icon">
+</picture> icon. </p>
 
-<p> Click <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/format_list_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png">
-</picture> to open the ROI Manager. </p>
-    
- - `ROI`: displays the index of the ROI, as displayed in the intensity and thresholding/mask images and saved in the MS Excel; this numbering can be changed by the user
- - `ILow`: value of the thresholding intensity used for the ROI (which can be changed by the user); it will be saved in the MS Excel; when loading ROIs from [ImageJ/Fiji](https://imagej.net/software/fiji/), `ILow` is 0 by default and should be changed if needed
- - `label 1`, `label 2`, `label 3`: labels to be entered by the user as tags of the specific ROI; it will be saved in the MS Excel
- - `select`: select the ROIs to be considered in the analysis
- - `delete`: select the ROIs to be permanently deleted (then click the button `Delete` to actually delete them and update the table and images)
- - Button `Save`: save the information on all the ROIs as a PyPOLAR ROI `.pyroi` file; the saved ROIs also contain the associated thresholding intensity for each ROI
- - Button `Load`: load the ROIs from a PyPOLAR ROI `.pyroi` file, or from an [ImageJ/Fiji](https://imagej.net/software/fiji/) ROI `.zip` or `.roi` file; for ROIs loaded from [ImageJ/Fiji](https://imagej.net/software/fiji/), `label 1` is the name of the ROI in [ImageJ/Fiji](https://imagej.net/software/fiji/) and can be changed
- - Button `Delete`: permanently deletes all the ROIs selected in `delete`; ROIs are renumbered in the ROI Manager and in the intensity and thresholding/mask images
+---
+
+### ROI Table Columns
+
+* **`ROI`**: The index number of the ROI. This matches the labels shown on the Intensity and Thresholding images and is used in the Excel export. You can manually renumber these if necessary.
+* **`ILow`**: The intensity threshold specific to that ROI. You can modify this value directly in the table. 
+  * *Note: When importing from ImageJ/Fiji, this defaults to 0 and should be updated for proper analysis.*
+* **`Label 1, 2, 3`**: Custom metadata tags (e.g., cell type, treatment, or condition). These labels are included in the final Excel output.
+* **`Select`**: Use the checkboxes to include or exclude specific ROIs from the current analysis. Toggle the column header to select/deselect all.
+* **`Delete`**: Mark specific ROIs for removal. 
 
 Use the toggle header to select or deselect all ROIs. 
+
+---
+
+### Action Buttons
+
+| Button | Description |
+| :--- | :--- |
+| **Save** | Exports all current ROIs and their associated `ILow` thresholds into a PyPOLAR `.pyroi` file. |
+| **Load** | Imports ROIs from a `.pyroi` file or an **ImageJ/Fiji** `.zip`/`.roi` file. For ImageJ imports, `Label 1` is automatically populated with the ImageJ ROI name. |
+| **Delete** | Permanently removes all ROIs checked in the `delete` column. The remaining ROIs are automatically renumbered in the manager and on the active images. |
