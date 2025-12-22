@@ -1,14 +1,14 @@
 [PyPOLARwiki home](./Home)
 
-<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Left panel](https://github.com/cchandre/Polarimetry/wiki/left-panel)
+<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Left panel](./left-panel)
 
-<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity)
+<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Intensity](./intensity)
 
-<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Thesholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask)
+<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Thesholding/Mask](./Thresholding-%E2%80%90-Mask)
 
-<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Options](https://github.com/cchandre/Polarimetry/wiki/Options)
+<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Options](./Options)
 
-<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Advanced](https://github.com/cchandre/Polarimetry/wiki/Advanced-options)
+<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Tab: Advanced](./Advanced-options)
 
 [Navigation toolbar](./navigation-toolbar)
 
