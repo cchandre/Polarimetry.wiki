@@ -32,10 +32,16 @@ The offset angle and the polarization direction are saved in the MS Excel file (
 
 <p>For 1PF: The drop down menu lists all the disk cones included in the app. If the disk cone to be used is not in the list, select `other`and download the appropriate disk cone. The choice of disk cone also sets the value for the offset angle.
 Click the button <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/photo_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/photo_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo.png">
 </picture> to visualize the disk cone used in the `1PF` analysis. The name of the disk cone used in the analysis is displayed below the dropdown menu. The name of the disk cone is saved in the MS Excel file (see `Save output` in the <a href="https://github.com/cchandre/Polarimetry/wiki/options/#save-output"> Options</a> tab). </p>
+
+Click the button <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/construction_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/construction.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/construction.png">
+</picture> for the calibration of disk cones for 1PF (for expert users); see [Disk cone calibration](https://github.com/cchandre/Polarimetry/wiki/options/#save-output) for more details.
 
 For 4POLAR: The upper drop down menu lists all the calibration data included in the app. If the calibration data to be used is not in the list, select `other` and download the appropriate calibration data. The calibration data is a `.txt` file containing a 4x3 matrix for `4POLAR 2D` (see [template](https://github.com/cchandre/Polarimetry/blob/master/pypolar/calibration/Calib_th_2D.txt)) or a 4x4 matrix for `4POLAR 3D` (see [template](https://github.com/cchandre/Polarimetry/blob/master/pypolar/calibration/Calib_th_3D.txt)). The name of the calibration data used in the analysis is displayed below the dropdown menu.
 Select the distribution of the polarization angles (0&deg;, 45&deg;, 90&deg;, 135&deg;) using the lower drop down menu: UL (upper left), UR (upper right), LR (lower right) and LL (lower left). The choice of distribution is saved in the MS Excel file (see `Save output` in the [Options](https://github.com/cchandre/Polarimetry/wiki/options/#save-output) tab).
