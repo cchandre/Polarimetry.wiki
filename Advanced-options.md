@@ -69,5 +69,5 @@ For more information on binning, click [here](https://en.wikipedia.org/wiki/Pixe
 <p> This option is used to remove some intensity from the stack. First, define the size in pixels (`Bin width` and `Bin height`) of the bin in the part of the intensity image. Second, select a point (center of the bin of size `Bin width` x `Bin height`) in the intensity image by clicking the button <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/removal_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/removal.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/removal.png">
+  <img alt="" align="center" width="30" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/removal.png">
 </picture>. Third, choose the value `Factor` (between 0 and 1) for the fraction of the mean intensity of the bin to be removed from the stack. The mean value over the selected bin weighted by the chosen factor is removed from the entire stack. The value `Removed intensity value` which is subtracted from the stack is indicated in the lower part of the panel. </p>
