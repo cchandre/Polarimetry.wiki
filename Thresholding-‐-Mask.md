@@ -50,7 +50,7 @@ The `ILow` value determines the threshold for analysis. You can adjust it using 
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/open_in_new.png">
       <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/open_in_new.png" valign="middle" width="30">
     </picture> 
-    <strong>Export Mask:</strong> Save the binary mask as a <code>.png</code>. You can generate masks from ROIs, the intensity threshold, or both. 
+    <strong>Export Mask:</strong> Save the binary mask as a <code>.png</code>. You can generate masks from ROIs, the intensity threshold, or a combination of both. 
     <blockquote>
       <strong>Note:</strong> Files are exported with the suffix <code>_roi</code> if `ROI`is selected. If <code>per ROI</code> is selected in the `Options` Tab, the masks are exported individually for each ROI with the suffix <code>_roi#</code>. If combined with `Intensity` an additional suffix <code>_intensity</code> is added. To use this mask for future PyPOLAR sessions, remove the suffix so the filename matches the name of the stack exactly.
     </blockquote>
