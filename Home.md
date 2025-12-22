@@ -1,4 +1,4 @@
-# [<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/main_icon.png" alt=" " align="center" width="50"/>](https://www.fresnel.fr/polarimetry) Welcome to the PyPOLAR wiki!
+# [<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="50"/>](https://www.fresnel.fr/polarimetry) Welcome to the PyPOLAR wiki!
 
 ![Version](https://img.shields.io/badge/version-v2.8.0-blue)
 ![Platform](https://img.shields.io/badge/platform-macOS|Windows|Linux-orange)
@@ -13,6 +13,6 @@ It is also possible to install and run PyPOLAR from PyPI, independently of the o
 - Website: [www.fresnel.fr/polarimetry](https://www.fresnel.fr/polarimetry)
 
 <div align="center">
-<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/PyPOLAR_layout.png" alt=" " width="400"/>  
+<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/PyPOLAR_layout.png" alt=" " width="400"/>  
 </div>
 
