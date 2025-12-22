@@ -1,4 +1,4 @@
-[PyPOLARwiki home](https://github.com/cchandre/Polarimetry/wiki/Home)
+[PyPOLARwiki home](./Home)
 
 <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [Left panel](https://github.com/cchandre/Polarimetry/wiki/left-panel)
 
