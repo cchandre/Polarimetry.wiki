@@ -1,4 +1,4 @@
-The Intensity and Thresholding/Mask tabs, as well as all generated Figures, contain the following set of buttons that help navigate the displayed images or figures.
+The Intensity and Thresholding/Mask tabs, as well as all generated figures, contain the following set of buttons that help navigate the displayed images or figures.
 
 <ul>
 <li> <picture>
@@ -45,6 +45,6 @@ Click this button to launch a file save dialog. You can save files with the foll
 
 
 
-In composite figures, one can display the coordinates, the intensity and the calculated parameter values by hovering the mouse pointer over the pixels of interest.
+In `Composite` figures, one can display the coordinates, the intensity and the calculated parameter values by hovering the mouse pointer over the pixels of interest.
 
-In histograms, one can display the calculated parameter values and respective counts by hovering the mouse pointer over the region of interest in the histogram.
+In `Histograms`, one can display the calculated parameter values and respective counts by hovering the mouse pointer over the region of interest in the histogram.
