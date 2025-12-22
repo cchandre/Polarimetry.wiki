@@ -16,9 +16,7 @@ The **ROI Manager** provides a centralized interface to edit, organize, tag, and
   * *Note: When importing from ImageJ/Fiji, this defaults to 0 and should be updated for proper analysis.*
 * **`Label 1, 2, 3`**: Custom metadata tags (e.g., cell type, treatment, or condition). These labels are included in the final Excel output.
 * **`Select`**: Use the checkboxes to include or exclude specific ROIs from the current analysis. Toggle the column header to select/deselect all.
-* **`Delete`**: Mark specific ROIs for removal. 
-
-Use the toggle header to select or deselect all ROIs. 
+* **`Delete`**: Mark specific ROIs for removal.  
 
 ---
 
