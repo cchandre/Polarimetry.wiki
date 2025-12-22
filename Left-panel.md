@@ -5,7 +5,7 @@ The basic elements to perform an analysis are listed on the left panel: select a
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/microscope_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/microscope.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/microscope.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/microscope.png">
 </picture> select a polarimetry method </h2>
 
 The list of methods is available [here](https://github.com/cchandre/Polarimetry/wiki/polarimetry-methods)
@@ -17,24 +17,24 @@ Note that when 4POLAR2D or 4POLAR3D is selected, an image registration is requir
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/download_file_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/download_file.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/download_file.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/download_file.png">
 </picture> download data to be analyzed </h2>
 
 <ul>
  <li><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/photo_fill_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo_fill.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo_fill.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo_fill.png">
 </picture> <code>Open file</code>: select a <code>.tiff</code> or <code>.tif</code> stack file  </li>
  <li><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/folder_open_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/folder_open.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/folder_open.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/folder_open.png">
 </picture> <code>Open folder</code>: select a folder containing <code>.tiff</code> or <code>.tif</code> stack files </li>
  <li><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/imagesmode_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/imagesmode.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/imagesmode.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/imagesmode.png">
 </picture> <code>Open figure</code>: select a <code>.pyfig</code> pickled file saved from a previous PyPOLAR analysis.
 For more information on <code>.pyfig</code> files, click <a href="./options/#save-output"> here</a>
  </li>
@@ -47,7 +47,7 @@ For more information on <code>.pyfig</code> files, click <a href="./options/#sav
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/build_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/build.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/build.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/build.png">
 </picture> select the method of analysis </h2>
 
 **Version:** `2.9.0` or later   
@@ -73,7 +73,7 @@ For more information on <code>.pyfig</code> files, click <a href="./options/#sav
 <p>For <code>Thresholding (auto)</code> and <code>Mask (auto)</code>, the menu icon is changed to <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/build_fill_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/build_fill.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/build_fill.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/build_fill.png">
 </picture></p>
 
 
@@ -83,7 +83,7 @@ For more information on <code>.pyfig</code> files, click <a href="./options/#sav
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/roi_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/roi.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/roi.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/roi.png">
 </picture> add one or multiple region(s) of interest (ROI) </h2>
 
 Click <code>Add ROI</code>. This selection is made on the [Thresholding/Mask](https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask) tab;  for more [details on ROIs](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI))
@@ -98,13 +98,13 @@ Double click to close the ROI.
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/play_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/play.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/play.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/play.png">
 </picture> click on <code>Analysis</code> </h2>  
 
 <p>Once the methods and data are selected, click on <code>Analysis</code> to perform the analysis; the icon becomes red <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/pause_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/pause.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/pause.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/pause.png">
 </picture> during the analysis</p>
 
 The analysis is performed with 8 or 16-bit images. In case of 32-bit images, they are converted to 16-bit images before analysis.  
@@ -114,7 +114,7 @@ The analysis is performed with 8 or 16-bit images. In case of 32-bit images, the
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/close_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/close.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/close.png">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/close.png">
 </picture> close figures </h2>  
 
 Click on close figures to close all windows containing output figures
