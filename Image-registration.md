@@ -1,46 +1,61 @@
-When the selected method of analysis is `4POLAR 2D` or `4POLAR 3D`, an image registration is needed. This image registration overlays the four images taken at four different polarization angles (0&deg;, 45&deg;, 90&deg;, 135&deg;). This procedure is performed using the [scale-invariant feature transform (SIFT)](http://www.scholarpedia.org/article/Scale_Invariant_Feature_Transform) algorithm. 
+For methods such as `4POLAR 2D` or `4POLAR 3D`, **image registration** is a mandatory step. This process aligns the four quadrants of your sensor—each capturing a different polarization angle ($0^\circ$, $45^\circ$, $90^\circ$, $135^\circ$)—so they perfectly overlay for analysis. PyPOLAR utilizes the [Scale-Invariant Feature Transform (SIFT)](http://www.scholarpedia.org/article/Scale_Invariant_Feature_Transform) algorithm to achieve sub-pixel alignment accuracy.
 
 
-Two options: 
-  * The registration has already been performed with PyPOLAR, so load the registration file (`*.pyreg` file containing the geometric transformation). Click 'Load'. 
-  * Otherwise, the registration is performed with a beads image file (`*.tif` or `*.tiff` file) and a whitelight image file (named `Whitelight.tif` or `Whitelight.tiff`). The two files need to be in the same folder. Click 'Perform'. A figure displays the resulting registration: If this registration is satisfactory, click 'Validate'. If it is satisfactory and you want to save it (to skip performing this registration in future analysis), click 'Save'. A `.pyreg` file is created in the same folder as the beads and whitelight files. 
 
-If the registration is unsuccessful or unsatisfactory, the parameters of the SIFT method can be changed. Click 'Change', and a window appears with the [parameters](#parameters) to change. Click 'Perform' to redo the registration. If at any stage, you want to abort registration, click 'Cancel'. A new registration can be initiated by selecting '4POLAR 2D' or '4POLAR 3D' as the method of analysis.
+### Registration Workflow
 
-***
+When the software detects a 4POLAR method, choose one of the following:
 
-## Method 
+* **Load Existing**: If you have already registered this specific optical setup, click **'Load'** to import a previously created registration file (`*.pyreg`).
+* **Perform New**: If no registration exists, ensure you have a **Beads image** (`*.tif`) and a **Whitelight image** (must be named `Whitelight.tif`) in the same folder.
+    * Click **'Perform'** to run the registration.
+    * Review the alignment figure. If accurate, click **'Validate'**. 
+    * To reuse this alignment later, click **'Save'** to generate a `.pyreg` file in the current folder.
+    * If the result is unsatisfactory, click **'Change'** to adjust the [SIFT parameters](#parameters).
 
-The image registration proceeds as follows: 
+---
 
-* First, it determines the contours of the four fields of view using the whitelight image  -- the image is thresholded using `cv2.threshold` with `cv2.THRESH_BINARY + cv2.THRESH_OTSU` and the contours are determined using `cv2.findContours` (see [OpenCV](https://docs.opencv.org/) documentation for more details) 
+### Method Details
 
-* Second, the beads image is split in four equal-sized images corresponding to the four polarized images of the beads using the contours obtained from the whitelight image; The intensities in the four images are normalized and thresholded using `cv2.threshold`
+The registration pipeline follows three main stages:
 
-* Third, the registration is performed using the polarized image on the top left as the fixed image and the three other polarized images as moving images. We use the scale-invariant feature transform (SIFT) algorithm `cv2.SIFT_create` to detect local features in the images. Using a matching algorithm between the location of the beads in the fixed and moving images (by solving the linear sum assignment problem with [`scipy.optimize.linear_sum_assignment`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html#scipy-optimize-linear-sum-assignment)), we determine the perspective transformations using `cv2.findHomography`. These geometric transformations will be applied to all the images selected in the analysis. 
+1.  **FOV Segmentation**: PyPOLAR analyzes `Whitelight.tif` using Otsu's thresholding and contour detection (`cv2.findContours`) to identify the boundaries of the four polarization fields.
+2.  **Bead Extraction**: The beads image is split into four separate images based on the Whitelight contours. Intensities are normalized and thresholded to isolate beads as distinct features.
+3.  **Feature Matching**: 
+    * The **Top-Left** quadrant is the "Fixed" (reference) image.
+    * The other three quadrants are "Moving" images.
+    * SIFT detects local features, and the software matches bead locations by solving a linear sum assignment problem ([`scipy.optimize.linear_sum_assignment`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html#scipy-optimize-linear-sum-assignment)).
+    * A **Homography Matrix** (`cv2.findHomography`) is calculated to map the moving images onto the fixed image.
 
-*** 
 
-## Parameters
 
-* `contrastThreshold`: The contrast threshold used to filter out weak features in semi-uniform (low-contrast) regions. The larger the threshold, the less features are produced by the detector.
+---
 
-* `sigma`: The sigma of the Gaussian applied to the input image at the octave #0. If your image is captured with a weak camera with soft lenses, you might want to reduce the number. For more information on these parameters, see [cv::SIFT Class Reference](https://docs.opencv.org/4.x/d7/d60/classcv_1_1SIFT.html).
+### Parameters
 
-   
-***
+Adjust these parameters if the software fails to find enough matching points or detects too much noise:
 
-## Troubleshooting
+* **`contrastThreshold`**: Used to filter out weak features. **Increase** this value to ignore low-contrast noise; **decrease** it if valid beads are being ignored.
+* **`sigma`**: The Gaussian blur applied at the initial stage. If your images are "soft" or captured with a low-resolution camera, reducing this number may improve feature detection.
 
-- What if the file `Whitelight.tif` is missing? Use [Fiji](https://imagej.net/software/fiji/) to create `Whitelight.tif` from a beads image file.
-     - Open the beads image file with [Fiji](https://imagej.net/software/fiji/).
-     - Adjust the brightness/contrast settings (Tab Image > Adjust > Brightness/Contrast) to visualize the four quadrants that contain the beads. You can manually set the intensity range with the "Set" button of the brightness/contrast window if needed.
-     - Using the *Oval* selection tool, draw a circle over the upper left quadrant; use shift to make the selection circular.
-     - When satisfied with the position and size of the circular selection, right-click on the selection and select "Create Mask". A new window will open with the respective selection as a black circle.
-     - Go back to the beads image file, click on the circular selection and displace it to the next quadrant; resize if needed to fit the quadrant. Right-click and "Create Mask" as before to add this second circular selection to the mask image.
-     - Proceed in the same way for the two last quadrants.
-     - Once done invert the LUT of the image to have white circles in a black background (Tab Image > Lookup Tables > Invert LUT). Save the mask as "Whitelight.tif".
-     
-     - An example of Fiji-built Whitelight is given below:
- 
-        <img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/Whitelight.png" alt=" " width="200"/>
+See the [OpenCV SIFT Reference](https://docs.opencv.org/4.x/d7/d60/classcv_1_1SIFT.html) for more technical details.
+
+---
+
+### Troubleshooting: Creating a Whitelight File
+
+If `Whitelight.tif` is missing, you can create one manually in [Fiji/ImageJ](https://imagej.net/software/fiji/) to define the quadrant locations:
+
+1.  Open your **Beads** image in Fiji.
+2.  Adjust **Brightness/Contrast** (`Image > Adjust > Brightness/Contrast`) until the four quadrants are visible.
+3.  Use the **Oval** selection tool (hold `Shift` for a perfect circle) to draw a circle over the upper-left quadrant.
+4.  Right-click the selection and choose **"Create Mask"**.
+5.  Move that selection to the next quadrant on the original image and repeat "Create Mask" until all four are done.
+6.  **Invert** the resulting mask image (`Image > Lookup Tables > Invert LUT`) so the circles are white on a black background.
+7.  Save the file as **`Whitelight.tif`**.
+
+**Example of a Fiji-built Whitelight mask:**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/Whitelight.png" alt="Whitelight mask example" width="250"/>
+</p>
