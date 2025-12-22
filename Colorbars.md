@@ -2,7 +2,11 @@
 
 You can visualize and export customized colorbars using our hosted Jupyter notebook:
 
-[<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/palette.png" width="30" valign="middle"/> **Open Colorbar Generator (Google Colab)**](https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing)
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/palette_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/palette.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/palette.png">
+</picture> <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing)"> Open Colorbar Generator (Google Colab) </a>
 
 #### Colormap Assignments
 * **Orientation ($\rho$):** Uses `hsv` or `colorwheel` (colorblind-friendly).
