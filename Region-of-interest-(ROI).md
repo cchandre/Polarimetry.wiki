@@ -44,4 +44,5 @@ A **Region of Interest (ROI)** is a closed area within an image used to isolate 
 Once confirmed, each ROI is numbered and visible on the [Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity) tab, the Thresholding/Mask tab, and within the ROI Manager list.  
  
 > [!NOTE]
-> When `Add ROI` is active, it is not possible to use the navigation toolbar (for, e.g., pan, zoom). First close the ROI before using the navigation toolbar again, or click again the button `Add ROI`.  
+> When `Add ROI` is active, it is not possible to use the navigation toolbar (for, e.g., pan, zoom). First close the ROI, or click again the button `Add ROI`, before using the navigation toolbar again.  
+When `Add ROI` is active, whether in the middle of drawing an ROI or not, click again the button to stop using it. 
