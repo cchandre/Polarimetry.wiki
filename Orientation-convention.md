@@ -1,9 +1,14 @@
-## Convention for the origin of the angles
+## Convention for Angle Origins
 
-The orientation angles &rho; (for sticks and histograms) are computed counter-clockwise in the field of view using the convention specified in the following image. Please also note the numbering of the pixels in the horizontal and vertical axes. 
+### In-Plane Orientation ($\rho$)
+The orientation angle $\rho$ (used for sticks and histograms) is calculated **counter-clockwise** within the field of view. The following image defines the origin and the direction of increase. Note the specific pixel numbering convention used for the horizontal ($x$) and vertical ($y$) axes.
 
-<div align="center">
-<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/convention.png" alt=" " width="300"/>
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/convention.png" alt="Coordinate system and rho angle convention" width="350"/>
+</p>
 
-For 4POLAR methods, the orientation angles &eta; (for sticks and histograms) are computed such that 0&deg; corresponds to being perpendicular to the image plane and 90&deg; to being parallel to the image plane. 
+### Out-of-Plane Orientation ($\eta$)
+For **4POLAR** methods, the orientation angle $\eta$ is defined relative to the imaging depth:
+* **$0^\circ$**: The transition dipole is **perpendicular** to the image plane.
+* **$90^\circ$**: The transition dipole is **parallel** to the image plane.
+
