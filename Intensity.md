@@ -4,15 +4,15 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
 
 <ul>
   <li><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/contrast_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/contrast.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/contrast.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/contrast_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/contrast.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/contrast.png">
 </picture> The contrast can be adjusted with the contrast slider on the right hand side of the tab. This value of the contrast will be used in the intensity images in the figures, but does not affect the analysis. </li>
 
   <li><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/square_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/square.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/square.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/square_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/square.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/square.png">
 </picture> displays the angle (in deg) and the length (in number of pixels) of the segment selected on the intensity image. The angle is defined counter-clockwise in the field of view (see <a href="./orientation-convention"> Angle orientation</a>). Click the left mouse button to select this segment. In order to display the distance in &mu;m, enter the length of a pixel in nm in the entry box right below.</li>
 
 </ul>
