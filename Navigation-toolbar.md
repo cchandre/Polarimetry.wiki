@@ -1,3 +1,5 @@
+The Intensity and Thresholding/Mask tabs, as well as all generated Figures, contain the following set of buttons that help navigate the displayed images or figures.
+
 <ul>
 <li> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/home_w.png" alt=" " align="center" width="30">
@@ -40,3 +42,9 @@ Put your mouse somewhere over an axes and press a mouse button. Define a rectang
 Click this button to launch a file save dialog. You can save files with the following extensions: `.png`, `.eps`, `.jpg`, `.pdf`, `.pgf`, `.ps`, `.raw`, `.svg`, `.tif`, `.webp`. </li>
 
 </ul>
+
+
+
+In composite figures, one can display the coordinates, the intensity and the calculated parameter values by hovering the mouse pointer over the pixels of interest.
+
+In histograms, one can display the calculated parameter values and respective counts by hovering the mouse pointer over the region of interest in the histogram.
