@@ -39,7 +39,7 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/crop_w.png">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/crop.png">
     <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/crop.png" alt="Crop Icon" align="center" width="30">
-  </picture>: click to open the <a href="" > Crop Manager</a>
+  </picture>: click to open the <a href="./Crop-Manager" > Crop Manager</a>
 </li>
 
 </ul>
