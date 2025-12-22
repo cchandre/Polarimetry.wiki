@@ -1,7 +1,7 @@
 <p> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/palette_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/blob/master/pypolar/icons/palette_w.png" alt=" " align="center" width="30">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/palette.png"  alt=" " align="center" width="30">
+  <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/palette.png">
 </picture> click this button to open a Jupyter notebook (hosted in Google Colab) to visualize, customize and save the colorbars used in PyPOLAR. This Jupyter notebook can be found <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing"> here</a>. </p>
 
 The Jupyter notebook generates the colorbar which is used to display the data. Each variable (see [Polarimetry methods](./polarimetry-methods) for more details) has two associated colormaps, the main (default) one and the colorblind-friendly one. 
@@ -13,7 +13,7 @@ The Jupyter notebook generates the colorbar which is used to display the data. E
 - The colormap for &eta; is `plasma`.   
 
 <div align="center">
-<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/colorbars.jpg" alt=" " width="500"/>  
+<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/colorbars.jpg" alt=" " width="500"/>  
 </div>
 
 The options for the displayed colorbar are:
@@ -30,7 +30,7 @@ The options for the displayed colorbar are:
 - **save extension:** the colorbar is saved using the extension specified here; possibilities are '.tif' and '.png'; click the folder icon on the left side of the notebook to locate the file
 - **resolution:** resolution of the image saved in the file
 
-# [<img src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/fiji.svg" alt=" " width="50"/>](https://imagej.net/software/fiji/) Colormaps used in PyPOLAR for ImageJ 
+# [<img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/fiji.svg" alt=" " width="50"/>](https://imagej.net/software/fiji/) Colormaps used in PyPOLAR for ImageJ 
 
 The PyPOLAR `.tif(ImageJ)` format saves a composite image of the intensity image and the composite image.
 
