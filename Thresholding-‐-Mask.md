@@ -1,49 +1,78 @@
-  The thresholding/mask tab displays the total intensity (total = sum over the angles) image of the stack to be analyzed with a threshold specified in `ILow`. The selected dark value has been removed from the intensity (see [Dark value](./dark-value) for more information on the dark).
+The **Thresholding/Mask** tab displays the total intensity image (the sum over all angles) of the stack to be analyzed, based on the threshold specified in `ILow`. Note that the [Dark value](./dark-value) is subtracted prior to displaying this intensity.
 
-Information on the Navigation toolbar can be found [here](https://github.com/cchandre/Polarimetry/wiki/navigation-toolbar).
+For general interface navigation, refer to the [Navigation toolbar](https://github.com/cchandre/Polarimetry/wiki/navigation-toolbar) documentation.
 
-  The value of `ILow` can be modified with the `ILow` slider. The entry box displays the selected `ILow` which can also be entered manually. The value of `ILow` used for the analysis is saved in the MS Excel file (see `Save output` in [Options](#options-tab) tab).
+---
+
+### Intensity Control (`ILow`)
+The `ILow` value determines the threshold for analysis. You can adjust it using the slider or by entering a value manually in the text box. The `ILow` value used during processing is automatically saved in the exported MS Excel file (see the [Options](#options-tab) tab).
+
+---
+
+### Visualization & Tools
 
 <ul>
-  <li> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/contrast_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/contrast.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/contrast.png">
-</picture> For improved visualization, the contrast can be adjusted with the slider on the right hand side of the tab. The selected contrast does not affect the analysis. 
+  <li>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/contrast_w.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/contrast.png">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/contrast.png" valign="middle" width="30">
+    </picture> 
+    <strong>Contrast & Transparency:</strong> Adjust visualization contrast using the right-hand slider. Use the <code>Transparency</code> slider to view pixels below the threshold. <em>Note: These settings assist with visualization only and do not affect the final analysis.</em>
+  </li>
 
-  The component of the image below the intensity threshold can be visualized in transparency using the `Transparency` slider. The selected transparency does not affect the analysis. </li>
+  <li>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/colorize_w.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/colorize.png">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/colorize.png" valign="middle" width="30">
+    </picture> 
+    <strong>Colormap:</strong> Click to toggle the thresholded image colormap between 'hot' and 'gray'.
+  </li>
 
-  <li> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/colorize_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/colorize.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/colorize.png">
-</picture> click this button to change the colormaps used in the thresholded image ('hot' or 'gray'). </li>
+  <li>
+    <strong>Background Mode:</strong> Switch between 
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/photo_fill_w.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo_fill.png">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo_fill.png" valign="middle" width="30">
+    </picture> dark mode or 
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/photo_w.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo.png">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo.png" valign="middle" width="30">
+    </picture> light mode for the background.
+  </li>
 
- <li> For improved visualization, a dark <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/photo_fill_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo_fill.png">
-</picture> or light <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/photo_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/photo.png">
-</picture> mode can be selected for the background. </li>
+  <li>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/open_in_new_w.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/open_in_new.png">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/open_in_new.png" valign="middle" width="30">
+    </picture> 
+    <strong>Export Mask:</strong> Save the binary mask as a <code>.png</code>. You can generate masks from ROIs, the intensity threshold, or both. 
+    <blockquote>
+      <strong>Note:</strong> Files are exported with the suffix <code>_roi</code> if `ROI`is selected. If <code>per ROI</code> is selected in the `Options` Tab, the masks are exported individually for each ROI with the suffix <code>_roi#</code>. If combined with `Intensity` an additional suffix <code>_intensity</code> is added. To use this mask for future PyPOLAR sessions, remove the suffix so the filename matches the name of the stack exactly.
+    </blockquote>
+  </li>
 
- <li> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/open_in_new_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/open_in_new.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/open_in_new.png">
-</picture> exports the binary mask in a `.png` format. Three options to create the masks: using selected ROIs only, using the image above threshold, or a combination of both (component of the image above threshold and inside selected ROIs). The file name of the exported mask includes the suffix `_mask` to avoid overwriting an existing mask for the same file. To use it for further analysis, remove this suffix.</li>
+  <li>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/format_list_w.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/format_list.png">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/format_list.png" valign="middle" width="30">
+    </picture> 
+    <strong>ROI Manager:</strong> Opens the <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager">ROI Manager</a> for detailed region selection.
+  </li>
 
-<li> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/format_list_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png">
-</picture> opens the ROI Manager (click <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager"> here </a> for more details) </li> 
+  <li>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/multiline_chart_w.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/multiline_chart.png">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/multiline_chart.png" valign="middle" width="30">
+    </picture> 
+    <strong>Edge Detection:</strong> Opens the <a href="https://github.com/cchandre/Polarimetry/wiki/edge-detection">Edge Detection</a> window. Use 'Compute' to detect edges from current threshold settings or 'Download' to import an external mask for contour determination.
+  </li>
+</ul>  
 
-<li> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/multiline_chart_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/multiline_chart.png">
-</picture> Click this button to open a window for the options to detect edges; Click 'Compute' to determine the edges of the thresholded image as displayed in the <a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask"> Thresholding/Mask</a> tab. Alternatively, contours can be determined from a mask; click 'Download', and select this mask to determine its edges. For more details, see <a href="https://github.com/cchandre/Polarimetry/wiki/edge-detection"> Edge detection</a>. Click 'Cancel' to close the window and inactivate edge detection. </li>
-</ul>
+
