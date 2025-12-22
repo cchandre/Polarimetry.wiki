@@ -68,9 +68,8 @@ For more information on <code>.pyfig</code> files, click <a href="./options/#sav
 - `Thresholding (manual)`: thresholding and regions of interest are manually selected for each stack  
 - `Thresholding (auto)`: thresholding and regions of interest are selected for the first stack and applied to each stack to be analyzed in batch mode  
 - `Mask (manual)`: a binary segmentation mask is applied to the analysis; the name of the segmentation mask has to be identical to the one of the stack with a `.png` extension. The mask file should be in the same folder as the stack.  
-- `Mask (auto)`: batch analysis, similar to `Thresholding (auto)` but with a segmentation mask applied to each stack. The mask files should be in the same folder as the stacks.    
-
-<p>For <code>Thresholding (auto)</code> and <code>Mask (auto)</code>, the menu icon is changed to <picture>
+- `Mask (auto)`: batch analysis, similar to `Thresholding (auto)` but with a segmentation mask applied to each stack. The mask files should be in the same folder as the stacks.
+&nbsp; <p>For <code>Thresholding (auto)</code> and <code>Mask (auto)</code>, the menu icon is changed to <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/build_fill_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/build_fill.png"  alt=" " align="center" width="30">
   <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/build_fill.png">
