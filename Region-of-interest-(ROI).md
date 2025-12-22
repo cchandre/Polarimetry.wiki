@@ -1,19 +1,47 @@
-A region of interest (ROI) is a closed area of an image in which you want to focus your image analysis. You can add as many ROIs as you want before starting the polarimetry analysis. ROIs can be polygon-shaped or freeform. ROIs should not overlap with each other.
+A **Region of Interest (ROI)** is a closed area within an image used to isolate specific data for analysis. You can define multiple polygon or freeform ROIs before starting the polarimetry analysis. 
 
-<p> For managing ROIs, open the <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager"> ROI Manager </a> by clicking <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/format_list_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/format_list.png">
-</picture></p>
+> [!IMPORTANT]
+> To ensure accurate data, ROIs should not overlap with one another.
 
+<p>To manage your selections, open the <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager"> ROI Manager</a> by clicking the 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/roi_w.png" alt=" " align="center" width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png"  alt=" " align="center" width="30">
-  <img alt="" align="center" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/roi.png">
-</picture> Add ROI: select an ROI on the <a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask"> Thresholding/Mask </a> tab. Each ROI, once confirmed, is numbered and displayed on the intensity image (<a href="https://github.com/cchandre/Polarimetry/wiki/intensity"> Intensity</a> tab), on the thresholded image (<a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask"> Thresholding/Mask </a> tab) and in the <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager"> ROI Manager </a>. For each ROI, the thresholding needs to be done *before* drawing the ROI to associate the thresholding intensity with the ROI. This thresholding intensity can be changed a posteriori using the <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager"> ROI Manager </a> (ILow column). 
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/format_list_w.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/format_list.png">
+  <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/format_list.png" valign="middle" width="30">
+</picture> icon. </p>
 
-For polygon-shaped ROIs, click successively the left mouse button.  
-For freeform ROIs, click continuously the right mouse button.   
-Double click to close the ROI.  
+### How to add an ROI
+
+<ol>
+  <li>
+    <strong>Threshold First:</strong> Adjust the thresholding intensity on the 
+    <a href="https://github.com/cchandre/Polarimetry/wiki/Thresholding-%E2%80%90-Mask">Thresholding/Mask</a> 
+    tab <strong>before</strong> drawing. This associates the current <code>ILow</code> value with that specific ROI.
+    <ul>
+      <li><em>Note: You can later modify this value in the <code>ILow</code> column of the ROI Manager.</em></li>
+    </ul>
+  </li>
+
+  <li>
+    <strong>Activate Tool:</strong> Click the <strong>Add ROI</strong> button 
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/roi_w.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/roi.png">
+      <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/roi.png" valign="middle" width="25" alt="Add ROI Icon">
+    </picture>.
+  </li>
+
+  <li>
+    <strong>Draw on Image:</strong>
+    <ul>
+      <li><strong>Polygon Shape:</strong> Click the <strong>left mouse button</strong> successively to place vertices.</li>
+      <li><strong>Freeform Shape:</strong> Click and hold the <strong>right mouse button</strong> to draw manually.</li>
+      <li><strong>Close ROI:</strong> <strong>Double-click</strong> to complete the shape.</li>
+    </ul>
+  </li>
+</ol>
+
+Once confirmed, each ROI is numbered and visible on the [Intensity](https://github.com/cchandre/Polarimetry/wiki/intensity) tab, the Thresholding/Mask tab, and within the ROI Manager list.  
  
-NB: When Add ROI is active, it is not possible to use the navigation toolbar (for, e.g., pan, zoom). First close the ROI before using the navigation toolbar again.  
+> [!NOTE]
+> When `Add ROI` is active, it is not possible to use the navigation toolbar (for, e.g., pan, zoom). First close the ROI before using the navigation toolbar again, or click the button `Add ROI`.  
