@@ -34,6 +34,11 @@
   </li>
 </ol>
 
+>[!NOTE]
+> **Naming Convention**: The ROI or mask filename must be **identical** to the image stack filename.   
+> **File Format**: The mask musty be a `.png` file. The ROI must be a `.pyroi` (PyPOLAR ROIs) file, a `.roi` (ImageJ) file, or a `.zip` (ImageJ) file.
+
+
 ### **Visualization and Results**
 
 After the analysis, use the following buttons to evaluate performance:
