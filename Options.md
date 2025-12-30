@@ -22,17 +22,13 @@ Check the boxes in the Show column for the figure types to be displayed, and in 
 ***
 
 ## Preferences
+The features below act interactively on displayed histograms and figures. 
 <ul>
   <li>Checkbox <b>Axes on figures</b>: if ticked, the pixel numbers on the axes of each figure are displayed on the showed or saved figure images</li>
   <li>Checkbox <b>Colorbar on figures</b>: if ticked, the colorbar of each composite or stick figure is displayed on the showed or saved figure images</li>
   <li>Checkbox <b>Colorblind-friendly</b>: if ticked, uses colorblind-friendly colormaps on the showed or saved figure images</li>
   <li>Spinners for the number of pixels separating sticks on stick maps: <b>vertical</b> = number of pixels separating sticks vertically, <b>horizontal</b> = number of pixels separating sticks horizontally (i.e., 1 means every pixel, 2 means every other pixel, etc...); the spinners apply directly to open stick figures</li>
-</ul>
-
-The above features act interactively on displayed histograms and figures. 
-
-<ul>
-<li> Spinner for the number of bins used in histograms (default=60) </li>
+<li> Spinner for the number of bins used in histograms (default=60, increment=5) </li>
  <li> 
   Button 
   <picture>
