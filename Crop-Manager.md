@@ -1,3 +1,5 @@
+# Crop Manager
+
 The **Crop Manager** provides a centralized interface to explore and edit the figures. Using the manager ensures that the exact same regions can be tracked accurately across different figures.
 
   <p> Open the manager by clicking the 
