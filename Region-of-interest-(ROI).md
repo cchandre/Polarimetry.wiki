@@ -1,3 +1,5 @@
+# Region of Interest (ROI)
+
 A **Region of Interest (ROI)** is a closed area within an image used to isolate specific data for analysis. You can define multiple polygon or freeform ROIs before starting the polarimetry analysis. 
 
 > [!IMPORTANT]
