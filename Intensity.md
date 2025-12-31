@@ -1,4 +1,6 @@
- The intensity tab displays the total intensity (total = sum over the polarization angles) image of the stack to be analyzed if the `Stack` slider in the lower right part of the tab is set to 'T', or the image *n* of the stack if the value of the `Stack` slider is set to *n*. The selected dark value has been removed from the total intensity (see [Dark value](./dark-value) for more information on the computation of the dark value).  
+# Intensity tab
+
+The intensity tab displays the total intensity (total = sum over the polarization angles) image of the stack to be analyzed if the `Stack` slider in the lower right part of the tab is set to 'T', or the image *n* of the stack if the value of the `Stack` slider is set to *n*. The selected dark value has been removed from the total intensity (see [Dark value](./dark-value) for more information on the computation of the dark value).  
 
 Information on the Navigation toolbar can be found [here](https://github.com/cchandre/Polarimetry/wiki/navigation-toolbar).
 
