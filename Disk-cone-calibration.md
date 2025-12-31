@@ -1,4 +1,4 @@
-## Disk Cone Calibration
+# Disk Cone Calibration
 
 **Disk Cone Calibration** compensates for optical distortions by identifying the most accurate disk cone for your dataset post-acquisition. The process analyzes image stacks containing a broad range of $\rho$ values but a narrow range of $\psi$ values. By calculating results for thousands of potential disk cones, the system identifies those with the lowest dispersion (standard deviation) in $\psi$.
 
