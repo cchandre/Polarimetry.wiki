@@ -1,3 +1,5 @@
+# Navigation toolbar
+
 The Intensity and Thresholding/Mask tabs, as well as all generated figures, contain the following set of buttons that help navigate the displayed images or figures.
 
 <ul>
