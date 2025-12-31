@@ -1,3 +1,5 @@
+# Left panel
+
 The basic elements to perform an analysis are listed on the left panel: select a polarimetry method, a stack to be analyzed and a method of analysis; then click the button `Analysis`
 
 ***
