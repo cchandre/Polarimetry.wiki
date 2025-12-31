@@ -1,4 +1,4 @@
-## Dark Signal Subtraction
+# Dark Signal Subtraction
 
 Image processing in PyPOLAR includes the subtraction of the **dark signal**—the electronic noise produced by the camera sensor even when no photons are present. This value depends on your camera temperature, gain, and exposure time.
 
