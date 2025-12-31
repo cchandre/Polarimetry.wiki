@@ -32,7 +32,7 @@ The offset angle and the polarization direction are saved in the MS Excel file (
 
 ## Disk cone / Calibration data (for 1PF and 4POLAR)
 
-<p>For 1PF: The drop down menu lists all the disk cones included in the app. If the disk cone to be used is not in the list, select `other`and download the appropriate disk cone. The choice of disk cone also sets the value for the offset angle.
+<p>For 1PF: The drop down menu lists all the disk cones included in the app. If the disk cone to be used is not in the list, select `other`and download the appropriate disk cone. 
 Click the button <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/photo_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/photo.png"  alt=" " align="center" width="30">
