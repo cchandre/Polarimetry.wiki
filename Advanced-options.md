@@ -1,4 +1,4 @@
-# Advanced tab
+# Advanced Tab
 
 ## Dark
 
