@@ -1,4 +1,4 @@
-## Edge Detection
+# Edge Detection
 
 Edge detection identifies cell boundaries and contours where image brightness changes sharply. This allows for the analysis of molecular orientation relative to structural features.
 
