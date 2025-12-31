@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/microscope_w.png" alt=" " width="30">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/microscope.png"  alt=" " width="30">
-  <img width= "30" alt="" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/microscope.png">
-</picture> Polarimetry Methods
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/microscope_w.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/microscope.png" width="30" valign="middle"></picture> Polarimetry Methods
 
 ***
 
