@@ -1,3 +1,5 @@
+# Image Registration
+
 For methods such as `4POLAR 2D` or `4POLAR 3D`, **image registration** is a mandatory step. This process aligns the four quadrants of your sensor—each capturing a different polarization angle ($0^\circ$, $45^\circ$, $90^\circ$, $135^\circ$)—so they perfectly overlay for analysis. PyPOLAR utilizes the [Scale-Invariant Feature Transform (SIFT)](http://www.scholarpedia.org/article/Scale_Invariant_Feature_Transform) algorithm to achieve sub-pixel alignment accuracy.
 
 
