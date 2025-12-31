@@ -1,4 +1,4 @@
-# Options tab
+# Options Tab
 
 ## Figures
 
