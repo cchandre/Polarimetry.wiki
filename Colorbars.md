@@ -1,3 +1,5 @@
+# Colorbars
+
 ### 🎨 Colorbar Customization
 
 You can visualize and export customized colorbars using our hosted Jupyter notebook:
