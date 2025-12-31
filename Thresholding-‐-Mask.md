@@ -1,3 +1,5 @@
+# Thresholding/Mask tab
+
 The **Thresholding/Mask** tab displays the total intensity image (the sum over all angles) of the stack to be analyzed, based on the threshold specified in `ILow`. Note that the [Dark value](./dark-value) is subtracted prior to displaying this intensity.
 
 For general interface navigation, refer to the [Navigation toolbar](https://github.com/cchandre/Polarimetry/wiki/navigation-toolbar) documentation.
