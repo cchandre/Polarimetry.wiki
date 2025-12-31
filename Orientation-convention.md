@@ -1,4 +1,4 @@
-## Convention for Angle Origins
+# Convention for Angle Origins
 
 ### In-Plane Orientation ($\rho$)
 The orientation angle $\rho$ (used for sticks and histograms) is calculated **counter-clockwise** within the field of view. The following image defines the origin and the direction of increase. Note the specific pixel numbering convention used for the horizontal ($x$) and vertical ($y$) axes.
