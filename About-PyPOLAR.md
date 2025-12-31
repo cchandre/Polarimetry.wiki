@@ -1,3 +1,5 @@
+# About PyPOLAR
+
 <table border="0">
 <tr>
  <td width="120" align="center" rowspan="2">
