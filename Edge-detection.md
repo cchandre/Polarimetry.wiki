@@ -26,10 +26,10 @@ The following parameters can be adjusted on the `Edge Detection` tab:
 | :--- | :--- | :--- |
 | **Low threshold** | Detection | Hysteresis lower bound (0-255). |
 | **High threshold** | Detection | Hysteresis upper bound (0-255). |
-| **Length** | Filter | Minimum pixel length for valid contours. |
+| **Length** | Filter | Minimum pixel number for valid contours. |
 | **Smoothing window** | Smoothing | Window size for the Savitzky-Golay filter. |
-| **Distance from contour** | Layer | Pixel offset from the detected boundary. |
-| **Layer width** | Layer | Thickness of the analysis region. |
+| **Distance from contour** | Layer | Offset from the detected boundary (in pixels). |
+| **Layer width** | Layer | Thickness of the analysis region (in pixels). |
 
 > [!TIP]
 > If your edges look "jagged," increase the **Smoothing window**. If you are picking up too much background noise, increase the **Low threshold**.
