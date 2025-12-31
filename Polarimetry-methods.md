@@ -59,8 +59,7 @@
 
    - variables: (&rho;, &psi;)  
    - $\rho\in [0, 180^\circ[$ (orientation) and $\psi\in [0^\circ, 180^\circ]$
-   - reference: [C. Rimoli, C. Valades Cruz, V. Curcio, M. Mavrakis, S. Brasselet, *4polar-STORM polarized super-resolution imaging of actin filament organization in cells*, Nat. Comm. 13, 301 (2022)](https://doi.org/10.1038/s41467-022-27966-w)
-
+  
 
 ***
 
