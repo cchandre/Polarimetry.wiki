@@ -1,4 +1,4 @@
-# ROI manager
+# ROI Manager
 
 The **ROI Manager** provides a centralized interface to edit, organize, tag, and export your [Regions of Interest (ROI)](https://github.com/cchandre/Polarimetry/wiki/region-of-interest-(ROI)). Using the manager ensures that specific regions can be tracked accurately across different analysis sessions.
 
