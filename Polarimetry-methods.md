@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/microscope_w.png" alt=" " width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/microscope.png"  alt=" " width="30">
   <img width= "30" alt="" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/microscope.png">
-</picture>
+</picture> Polarimetry Methods
 
 ***
 
