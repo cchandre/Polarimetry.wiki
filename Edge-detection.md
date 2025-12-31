@@ -7,7 +7,7 @@ Edge detection identifies cell boundaries and contours where image brightness ch
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/multiline_chart_w.png">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/multiline_chart.png">
   <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/multiline_chart.png" valign="middle" width="30">
-</picture> icon. The button remains **blue** while the module is active. </p>
+</picture> icon. An <code>Edge Detection</code> tab appears on the right of the <code>Advanced</code> tab. The button remains **blue** while the module is active. </p>
 
 ### Computational Workflow
 
@@ -19,6 +19,8 @@ Edge detection identifies cell boundaries and contours where image brightness ch
 ---
 
 ### Parameters
+
+The following parameters can be adjusted on the `Edge Detection` tab:
 
 | Parameter | Type | Description |
 | :--- | :--- | :--- |
