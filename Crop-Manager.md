@@ -10,12 +10,12 @@ The **Crop Manager** provides a centralized interface to explore and edit the fi
    icon. </p>
 
   <ul>
-    <li>enter the x-range (xlim) and y-range (ylim) of interest in the entry boxes by clicking enter after entering each value. The new xlim and ylim are automatically applied to all displayed figures  </li>
-    <li>click <code>Get</code> to get the x-range and y-range of the active figure</li>
-    <li>click <code>Crop</code> for cropping figures to the same xlim and ylim as the active figure</li>
-    <li>click <code>Resize</code> to resize all the figure windows to the same size as the active figure</li>
-    <li>click on <code>Create ROI</code> to create a rectangular ROI with the set limit on the active figure; the values are also the ones used in the saved animated gif (see <code>Save output</code>)</li>
-    <li>click on <code>Reset</code> to go back to the original x-range and y-range</li>
+    <li>enter the axis limits, x-range (xlim) and y-range (ylim), of interest in the entry boxes by clicking enter after entering each value. The new axis limits are automatically applied to all displayed figures  </li>
+    <li>click a reference figure, then click <code>Get</code> to display its axis limits (xlim and ylim)</li>
+    <li>click <code>Crop</code> to crop figures according to the displayed axis limits</li>
+    <li>double-click a reference figure, then click <code>Resize</code> to match all other figures to its size</li>
+    <li>click on <code>Create ROI</code> to create a rectangular ROI with the displayed axis limits; the values are also the ones used in the saved animated gif (see <code>Save output</code>)</li>
+    <li>click on <code>Reset</code> to reset axis limits to their original values</li>
   </ul>
 </li>
 
