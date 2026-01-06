@@ -17,9 +17,11 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
   <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/square.png">
 </picture> button to display the angle (in deg) and the length (in number of pixels) of the segment selected on the intensity image. In order to display the distance in &mu;m, enter the length of a pixel in nm in the entry box right below. The angle is defined counter-clockwise in the field of view (see <a href="./orientation-convention"> Angle orientation</a>). Click the left mouse button to select the start and end of this segment. 
 
-> [!NOTE]
+> Note
 > Click the square button at any time to exit the line segment drawing mode.
 When the square button is active, it is not possible to use the navigation toolbar (for, e.g., pan, zoom). First draw the line segment, or click again the square button, before using the navigation toolbar again. 
+
+
 
 
   The lower left part of the tab indicates the name of the stack to be analyzed.
