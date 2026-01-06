@@ -19,7 +19,7 @@ Information on the Navigation toolbar can be found [here](https://github.com/cch
 
 > [!NOTE]
 > Click the square button at any time to exit the line segment drawing mode.
-When the square button is active, it is not possible to use the navigation toolbar (for, e.g., pan, zoom). First draw the line segment, or click again the square button, before using the navigation toolbar again.   </p>
+When the square button is active, it is not possible to use the navigation toolbar (for, e.g., pan, zoom). First draw the line segment, or click again the square button, before using the navigation toolbar again. 
 
 </li>
 
