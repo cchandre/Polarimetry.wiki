@@ -67,8 +67,8 @@ The features below act interactively on displayed histograms and figures.
 
   The `Save output` table lists the saving options: 
 
+- `Data (.csv)` for saving the values of the variables for each pixel used in the analysis as a CSV table; if the file already exists, the file is overwritten   
 - `Data (.mat)` for saving the values of the variables for each pixel used in the analysis as a MATLAB `.mat` file   
-       
 - `Mean values (.xlsx)` for saving the mean values of the variables in a MS Excel file   
 - `Movie (.gif)` for an animated gif file of the acquired stack or a region of the stack. Use the Crop Manager to define this region.
   
