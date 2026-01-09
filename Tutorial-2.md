@@ -1,7 +1,7 @@
 # Tutorial 2: Masks and ROI management
 
 ### 1. Initial setup and image loading
-* **Choose the experimental method and file to analyze:** As in Step 1 of Tutorial 1.
+* Choose the experimental method and file to analyze as in Step 1 of Tutorial 1.
 
 ---
 
