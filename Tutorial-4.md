@@ -24,7 +24,7 @@ Use this method for normalizing to local structural orientations like the cell c
 
 ### 4. Execution and output exploration
 * **Configure Analysis:** Set your experimental parameters, variables to calculate and output files as described in [Tutorial 1](./tutorial-1).
-* **Analyze:** Click the _Analysis_ button in the left panel. Explore figures as described in Step 4 of [Tutorial 1](./tutorial-1). If _Histogram_ is selected, additional histograms displaying normalized $\rho$ values in the 0–180° and 0–90° ranges will be generated. If _Data (.csv)_, _Data (.mat)_ or _Mean values (.xlsx)_ is selected, the normalized values are also exported to the respective output files.
+* **Analyze:** Click the _Analysis_ button in the left panel. Explore figures as described in Step 4 of [Tutorial 1](./tutorial-1). If _Histogram_ is selected, additional histograms displaying normalized $\rho$ values in the 0–180° and 0–90° ranges will be generated. If _Data_ (`.csv`), _Data_ (`.mat`) or _Mean values_ (`.xlsx`) is selected, the normalized values are also exported to the respective output files.
 * **Verify the edge detection accuracy:**
     * Show or save the _Intensity_ figure.
     * The local orientations of the boundary are color-coded using the $\rho$ value colorbar for visual confirmation.
