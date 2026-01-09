@@ -4,7 +4,7 @@
 
 - [Tutorial 2: Masks and ROI management](./tutorial-2)
 
-   Learn how to manage specific regions by using predefined binary masks, manual drawing tools, or imported ROI files.
+   Learn how to manage specific regions by using predefined binary masks, manual ROI drawing tools, or imported ROI files.
 
 - [Tutorial 3: Batch analysis for multiple files](./tutorial-3)
 
