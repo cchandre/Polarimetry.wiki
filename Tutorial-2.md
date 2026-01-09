@@ -20,7 +20,7 @@ combine intensity thresholding with ROIs, adjust the threshold intensity $I_{low
 ---
 
 ### 3. Option C: Pixel selection by importing predefined ROIs 
-* **Load ROIs:** PyPOLAR supports native _.pyroi_ files, as well as _.roi_ or `.zip` files generated in [ImageJ/Fiji](https://imagej.net/software/fiji/).
+* **Load ROIs:** PyPOLAR supports native `.pyroi` files, as well as `.roi` or `.zip` files generated in [ImageJ/Fiji](https://imagej.net/software/fiji/).
     * Select _ROI_ from the tool dropdown menu in the left panel to browse for your file. The ROI filename must be identical to the image stack filename.
     * Alternatively, load ROIs directly within the _ROI Manager_ using the _Load_ button.
 
