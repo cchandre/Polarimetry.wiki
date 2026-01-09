@@ -8,9 +8,7 @@
 
 ### 2. Option A: Normalization to a single reference angle
 Use this method for normalizing to global orientations like embryo axes, cell division axes, or migration directions.
-* **Set angle:** Enter the specific angle value in the **Reference(deg)** box in the **Rotation** panel of the **Advanced** tab and hit Enter. 
-* **Angle Tool:** If needed, use the square icon angle tool in the right panel of the **Intensity** tab to draw a line manually on the image to find the correct angle value. 
-* **Important:** If you have rotated the image (**Figure(deg)** feature in the **Rotation** panel of the **Advanced Tab**), ensure the reference angle is determined based on the newly rotated figure appearing in the **Intensity** tab.
+* **Set angle:** Enter the specific angle value in the **Reference(deg)** box in the **Rotation** panel of the **Advanced** tab and hit Enter. If needed, use the square icon angle tool in the right panel of the **Intensity** tab to draw a line manually on the image to find the correct angle value. If you have rotated the image (**Figure(deg)** feature in the **Rotation** panel of the **Advanced Tab**), ensure the reference angle is determined based on the newly rotated figure appearing in the **Intensity** tab.
 
 ---
 
@@ -26,9 +24,7 @@ Use this method for normalizing to local structural orientations like the cell c
 
 ### 4. Execution and output exploration
 * **Configure Analysis:** Set your experimental parameters, variables to calculate and output files as described in Tutorial 1.
-* **Analyze:** Click the **Analysis** button in the left panel. Explore figures as described in Step 4 of Tutorial 1. 
-* **Review Results:** * **Histograms:** If **Histogram** is selected, additional histograms displaying normalized $\rho$ values in the 0–180° and 0–90° ranges will be generated. 
-    * **Data Export:** If **Data (.csv)**, **Data (.mat)** or **Mean values (.xlsx)** is selected, the normalized values are also exported to the respective output files.
+* **Analyze:** Click the **Analysis** button in the left panel. Explore figures as described in Step 4 of Tutorial 1. If **Histogram** is selected, additional histograms displaying normalized $\rho$ values in the 0–180° and 0–90° ranges will be generated. If **Data (.csv)**, **Data (.mat)** or **Mean values (.xlsx)** is selected, the normalized values are also exported to the respective output files.
 * **Verify the edge detection accuracy:**
     * Show or save the **Intensity** figure.
     * The local orientations of the boundary are color-coded using the $\rho$ value colorbar for visual confirmation.
