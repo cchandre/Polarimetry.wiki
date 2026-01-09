@@ -102,7 +102,7 @@ Double click to close the ROI.
   <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/play.png">
 </picture> click on <code>Analysis</code> </h2>  
 
-<p>Once the methods and data are selected, click on <code>Analysis</code> to perform the analysis; the icon becomes red <picture>
+<p>Once the methods and data are selected, click on <code>Analysis</code> to perform the analysis; the icon becomes <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/pause_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/pause.png"  alt=" " align="center" width="30">
   <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/pause.png">
