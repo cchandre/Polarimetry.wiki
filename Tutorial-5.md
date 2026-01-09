@@ -15,7 +15,7 @@
 ---
 
 ### 2. Using the Crop Manager
-* **Open the Crop Manager:** Click the **Crop Manager icon** at the bottom of the **Preferences** panel in the **Options** tab.
+* **Open the Crop Manager:** Click the **Crop Manager** icon at the bottom of the **Preferences** panel in the **Options** tab.
 * **Get axis limits:** Display the x and y axis limits of any active image figure by clicking the **Get** button.  
 * **Crop figures:**
     * Enter the x and y axis limits in the **xlim**, **ylim** boxes to crop all image figures using these limits.
