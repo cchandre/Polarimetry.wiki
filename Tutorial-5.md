@@ -27,5 +27,4 @@
 ---
 
 ### 3. Customizing colorbars
-* **Accessing customization:** Click the **palette button** at the bottom right of the **Options** tab to customize the colorbars used for displaying variable values. 
-* **Personalization:** This opens a Jupyter notebook when you can visualize colorbars and personalize their appearance (horizontal, vertical, or polar; label position; figure and font size; number of ticks; colorblind-friendly etc).
+Click the **palette button** at the bottom right of the **Options** tab to customize the colorbars used for displaying variable values. This opens a Jupyter notebook when you can visualize colorbars and personalize their appearance (horizontal, vertical, or polar; label position; figure and font size; number of ticks; colorblind-friendly etc).
