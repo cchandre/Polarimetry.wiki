@@ -1,6 +1,6 @@
 - [Tutorial 1: Analysis and output for single files using intensity thresholding](./tutorial-1)
 
-   Learn how to analyze single image stacks by applying intensity thresholds to focus on selected pixels and export results in various formats. This tutorial is highly recommended for beginners.
+   Learn how to analyze single image stacks by applying intensity thresholds to select pixels of interest and export results in various formats. This tutorial is highly recommended for beginners.
 
 - [Tutorial 2: Masks and ROI management](./tutorial-2)
 
