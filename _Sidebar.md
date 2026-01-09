@@ -30,7 +30,7 @@
 
 [Disk cone calibration](./Disk-cone-calibration)
 
-Tutorials
+[Tutorials](./tutorials)
 
 [Colorbars](./colorbars)
 
