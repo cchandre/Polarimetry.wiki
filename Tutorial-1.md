@@ -22,6 +22,12 @@
 * **Customize:** Change the colormap or background for thresholding using the tools in the right panel.
 * **Use the navigation toolbar:** Use the toolbar to zoom and scroll for finer pixel selection.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2a.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2a.png" width="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2b.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2b.png" width="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2c.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2c.png" width="150"/></a>
+</p>
+
 ---
 
 ### 3. Configuration and parameters
@@ -32,6 +38,11 @@
     * `.mat` (Matlab) / `.csv`: For per-pixel values.
     * `.xlsx` (Excel): For mean values. The Excel file also includes all experimental settings used for the analysis, such as $I_{low}$, disk cone, dark value, and polarization direction/offset.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_3a.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_3a.png" width="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_3b.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_3b.png" width="150"/></a>
+</p>
+
 ---
 
 ### 4. Execution and results
@@ -41,3 +52,8 @@
     * **Interactivity:** Hover the mouse over images to see variable values or over histogram bins to see the respective values over bins. Consult [Tutorial 5](./tutorial-5) for more tips on exploring figures interactively.
 * **Close figures:** Use the _Close figures_ button in the left panel to close all output figures.
 * **Reset workspace:** To clear the _Figures_, _Save output_, and _Variables_ tables, click the _trash_ button at the bottom right of the _Options_ tab.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_4a.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_4a.png" width="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_4b.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_4b.png" width="150"/></a>
+</p>
