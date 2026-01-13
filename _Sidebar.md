@@ -31,7 +31,7 @@
 [Disk cone calibration](./Disk-cone-calibration)
 
 <details>
-  <summary><b>[[Tutorials]]</b> (Click to expand)</summary>
+  <summary><b>[[Tutorials]]</b></summary>
   
   * [[Tutorial 1]]
   * [[Tutorial 2]]
@@ -39,8 +39,6 @@
   * [[Tutorial 4]]
   * [[Tutorial 5]]
 </details>
-
-[Tutorials](./tutorials)
 
 [Colorbars](./colorbars)
 
