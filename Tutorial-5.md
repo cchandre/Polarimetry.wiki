@@ -13,6 +13,16 @@
     * _Pan/Zoom_: Click to zoom into the image or to scroll across zoomed regions.
     * _Save_: Manually export the current view as an image file.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1a.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1a.png" height="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1b.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1b.png" height="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1c.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1c.png" height="150"/></a>
+</p>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1d.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1d.png" height="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1e.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_1e.png" height="150"/></a>
+</p>
+
 ---
 
 ### 2. Using the Crop Manager
@@ -25,7 +35,17 @@
 * **Create ROI from crop (optional):** You can convert your current zoom/crop limits into a rectangle ROI by clicking _Create ROI_.
 * **Resize figures:** To optimize your workspace when managing multiple figure windows, resize your figure of interest and click _Resize_ to match all other figures to its dimensions. Select or update the reference figure at any time by double-clicking it before hitting the _Resize_ button.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_2.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_2.png" height="150"/>
+  </a>
+</p>
+
 ---
 
 ### 3. Customizing colorbars
 Click the palette button at the bottom right of the _Options_ tab to customize the colorbars used for displaying variable values. This opens a [Jupyter notebook](https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing) when you can visualize colorbars and personalize their appearance (horizontal, vertical, or polar; label position; figure and font size; number of ticks; colorblind-friendly etc).
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_3.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto5_3.png" height="150"/>
+  </a>
+</p>
