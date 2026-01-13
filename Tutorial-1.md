@@ -7,7 +7,10 @@
 * **Navigate stack:** Use the bottom-right slider to scroll through stack images.
 * **Adjust contrast:** Use the contrast feature in the right panel to adjust the contrast as needed; this will not impact the final analysis.
 
-<img src="raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_1.png" width="150">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_1.png" width="150"/>
+</p>
+
 
 ---
 
