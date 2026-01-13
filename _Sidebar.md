@@ -33,11 +33,11 @@
 <details>
   <summary><b>[[Tutorials]]</b></summary>
   
-  * [[Tutorial 1]]
-  * [[Tutorial 2]]
-  * [[Tutorial 3]]
-  * [[Tutorial 4]]
-  * [[Tutorial 5]]
+  * [[Tutorial 1]] (basic analysis)
+  * [[Tutorial 2]] (mask and ROI)
+  * [[Tutorial 3]] (batch analysis)
+  * [[Tutorial 4]] (angle and edge)
+  * [[Tutorial 5]] (figures)
 </details>
 
 [Colorbars](./colorbars)
