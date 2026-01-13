@@ -22,25 +22,11 @@
 * **Customize:** Change the colormap or background for thresholding using the tools in the right panel.
 * **Use the navigation toolbar:** Use the toolbar to zoom and scroll for finer pixel selection.
 
-<table width="100%">
-  <tr>
-    <td width="33.3%" align="center">
-      <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2a.png">
-        <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2a.png" width="150"/>
-      </a>
-    </td>
-    <td width="33.3%" align="center">
-      <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2b.png">
-        <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2b.png" width="150"/>
-      </a>
-    </td>
-    <td width="33.3%" align="center">
-      <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2c.png">
-        <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2c.png" width="150"/>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2a.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2a.png" width="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2b.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2b.png" width="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2c.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_2c.png" width="150"/></a>
+</p>
 
 ---
 
