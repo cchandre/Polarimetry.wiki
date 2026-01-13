@@ -19,18 +19,18 @@ combine intensity thresholding with ROIs, adjust the threshold intensity $I_{low
 
 ---
 
-### 3. Option C: Pixel selection by importing predefined ROIs 
+### 2. Option C: Pixel selection by importing predefined ROIs 
 * **Load ROIs:** PyPOLAR supports native `.pyroi` files, as well as `.roi` or `.zip` files generated in [ImageJ/Fiji](https://imagej.net/software/fiji/).
     * Select _ROI_ from the tool dropdown menu in the left panel to browse for your file. The ROI filename must be identical to the image stack filename.
     * Alternatively, load ROIs directly within the _ROI Manager_ using the _Load_ button.
 
 ---
 
-### 4. Interacting with the ROI Manager
+### 3. Interacting with the ROI Manager
 * **Explore and modify the ROI list:** The index number of the ROI is used in the Excel export. You can manually renumber these if necessary. Specific ROIs can be selected or deselected for analysis in the _ROI Manager_, and appear interactively in the _Intensity_ and _Thresholding/Mask_ tabs. If an ROI is permanently deleted, the remaining regions are renumbered automatically. $I_{low}$ values and labels added and displayed in the _ROI Manager_ are saved in the `.pyroi` file and in the final Excel file.
 
 ---
 
-### 5. Analysis and results 
+### 4. Analysis and results 
 * **Configure analysis:** Set your experimental parameters, variables to calculate and output files as described in Step 3 of [Tutorial 1](./tutorial-1). If results need to be displayed individually for each ROI, click _per ROI_ in the _Options_ tab to generate histograms and Excel reports for individual ROIs. The _per ROI_ feature is interactive; clicking it again will pool all ROI data into a single result.
 * **Analyze:** Click the _Analysis_ button in the left panel. Explore figures as described in Step 4 of [Tutorial 1](./tutorial-1).
