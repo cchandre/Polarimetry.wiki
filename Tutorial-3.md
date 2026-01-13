@@ -6,12 +6,22 @@
     * Mask files must be `.png` files. 
     * ROI files must be `.pyroi`/`.roi`/`.zip` files.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto3_1.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto3_1.png" height="150"/>
+  </a>
+</p>
+
 ---
 
 ### 2. Loading batch
 * **Open batch:** Select _Open folder_ from the image dropdown menu in the left panel to browse and select the folder containing your image stacks.
 * **Define intensity threshold:** If not using masks or ROIs, set a global $I_{low}$ threshold in the _Thresholding/Mask_ tab that is appropriate for the signal levels across all files.
 * **Include masks/ROIs:** If you wish to use predefined masks or ROIs for the batch, select _Mask_ or _ROI_ in the tool dropdown in the left panel. Browse and select the folder containing your mask or ROI files. The software will automatically pair image files with their corresponding `.png` or `.pyroi`/`.roi`/`.zip` files.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto3_2a.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto3_2a.png" height="150"/></a>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto3_2b.png"><img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto3_2b.png" height="150"/></a>
+</p>
 
 ---
 
