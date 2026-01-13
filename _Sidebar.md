@@ -36,7 +36,7 @@
   * [[Tutorial 1]] (basic analysis)
   * [[Tutorial 2]] (mask and ROI)
   * [[Tutorial 3]] (batch analysis)
-  * [[Tutorial 4]] (angle and edge)
+  * [[Tutorial 4]] (reference angle and boundary)
   * [[Tutorial 5]] (figures)
 </details>
 
