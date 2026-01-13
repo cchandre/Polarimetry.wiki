@@ -8,7 +8,9 @@
 * **Adjust contrast:** Use the contrast feature in the right panel to adjust the contrast as needed; this will not impact the final analysis.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_1.png" width="150"/>
+  <a href="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_1.png">
+    <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/tutos/Tuto1_1.png" width="150" alt="Tutorial 1 Image"/>
+  </a>
 </p>
 
 
