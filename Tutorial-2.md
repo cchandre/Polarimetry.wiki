@@ -1,5 +1,5 @@
 # Tutorial 2: Masks and ROI management
-
+[Watch Tutorial 2](https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial2.mp4)
 ### 1. Initial setup and image loading
 * Choose the experimental method and file to analyze as in Step 1 of [Tutorial 1](./tutorial-1).
 
