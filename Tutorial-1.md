@@ -1,5 +1,5 @@
 # Tutorial 1: Analysis and output for single files using intensity thresholding
-[Watch the Tutorial](https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial1.mp4)
+[Watch Tutorial 1](https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial1.mp4)
 ### 1. Initial setup and image loading
 * **Select method:** Choose the experimental method in the left panel (e.g., 1PF).
 * **Open file:** Use the _Open file_ button in the image dropdown menu in the left panel to browse and select your file.
