@@ -1,5 +1,5 @@
 # Tutorial 5: Interactive figure exploration, cropping, and colorbar customization
-
+[Watch Tutorial 5](https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial5.mp4)
 ### 1. Interactive figure exploration
 * **Edit figures:** In the _Options_ tab, look for the _Preferences_ panel.
     * Choose whether you want to display the axes and colorbars in the displayed figures by selecting the respective buttons. If needed, use colorblind-friendly colorbars by selecting the respective button. 
