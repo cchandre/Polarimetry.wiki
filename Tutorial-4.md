@@ -1,5 +1,5 @@
 # Tutorial 4: Normalizing ρ values with respect to a reference angle or boundary
-
+[Watch Tutorial 4](https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial4.mp4)
 ### 1. File preparation and pixel selection
 * **Select method and file:** Choose the experimental method and file to analyze as in Step 1 of [Tutorial 1](./tutorial-1).
 * **Select pixels to analyze:** Select the pixels to analyze using intensity thresholding, masks, or ROIs. See Tutorials [1](./tutorial-1) and [2](./tutorial-2) for detailed steps.
