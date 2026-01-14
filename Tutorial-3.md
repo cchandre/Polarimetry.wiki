@@ -1,5 +1,5 @@
 # Tutorial 3: Batch analysis for multiple files
-
+[Watch Tutorial 3](https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial3.mp4)
 ### 1. Preparation and folder setup
 * **Select method:** Choose the experimental method (e.g., 1PF) in the left panel.
 * **Organize data:** Place all image stacks to be analyzed in a single folder. If using masks or ROIs, ensure that mask/ROI filenames match their corresponding image stack filenames exactly. 
