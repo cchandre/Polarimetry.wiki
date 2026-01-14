@@ -1,7 +1,10 @@
 - [Tutorial 1: Analysis and output for single files using intensity thresholding](./tutorial-1)
 
    Learn how to analyze single image stacks by applying intensity thresholds to select pixels of interest and export results in various formats. This tutorial is highly recommended for beginners.   
-   [VIDEO](https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial1.mp4)
+   [Watch the Tutorial](https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial1.mp4)
+
+<video src="https://media.githubusercontent.com/media/cchandre/Polarimetry/master/pypolar/tutos/Tutorial1.mp4" controls="controls" style="max-width: 100%;">
+</video>
 
 - [Tutorial 2: Masks and ROI management](./tutorial-2)
 
