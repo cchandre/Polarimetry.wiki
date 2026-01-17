@@ -83,7 +83,7 @@ The features below act interactively on displayed histograms and figures.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/palette_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/palette.png"  alt=" " align="center" width="30">
   <img alt="" align="center" width="30" src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/palette.png">
-</picture> click this button to open a Jupyter notebook to visualize, customize and save the colorbars used in PyPOLAR. This Jupyter notebook can be found <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing"> here</a>. For more details on this Jupyter notebook and the options to generate the colorbars, click <a href='./colorbars'> here</a> </p>
+</picture> click this button to open a Jupyter notebook to visualize and personalize the appearance of colorbars used in PyPOLAR. This Jupyter notebook can be found <a href="https://colab.research.google.com/drive/1Ho8kU1yYrtltQ0xPs5SB9osiB2fRG4SJ?usp=sharing"> here</a>. For more details on this Jupyter notebook and the options to generate the colorbars, click <a href='./colorbars'> here</a> </p>
 
 <p> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/icons/wiki/delete_forever_w.png" alt=" " align="center" width="30">
