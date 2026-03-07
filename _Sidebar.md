@@ -45,3 +45,5 @@
 [Publications using PyPOLAR](./Publications)
 
 <img src="https://raw.githubusercontent.com/cchandre/Polarimetry/master/pypolar/main_icon.png" alt=" " align="center" width="20"/> [About PyPOLAR](./About-pypolar)
+
+[How to cite PyPOLAR](./cite-pypolar)
