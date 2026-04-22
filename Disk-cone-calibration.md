@@ -30,7 +30,7 @@
   </li>
 
   <li>
-    <strong>Save:</strong> Once finished, an MS Excel file containing the full results is automatically saved in the <strong>Stack Folder</strong>.
+    <strong>Save:</strong> Once finished, a CSV file and an MS Excel file containing the full results are automatically saved in the <strong>Stack Folder</strong>.
   </li>
 </ol>
 
