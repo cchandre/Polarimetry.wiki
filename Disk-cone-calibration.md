@@ -32,6 +32,10 @@
   <li>
     <strong>Save:</strong> Once finished, a CSV file and an MS Excel file containing the full results are automatically saved in the <strong>Stack Folder</strong>.
   </li>
+
+  <li>
+    <strong>Load:</strong> It is possible to load a previous analysis to plot the results of the disk cone calibration a posteriori. Click <code>Load</code> and select a CSV file from a previous calibration. 
+  </li>
 </ol>
 
 >[!NOTE]
