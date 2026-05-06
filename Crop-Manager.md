@@ -10,7 +10,7 @@ The **Crop Manager** provides a centralized interface to explore and edit the fi
    icon. </p>
 
   <ul>
-    <li>enter the axis limits, x-range (xlim) and y-range (ylim), of interest in the entry boxes by clicking enter after entering each value. The new axis limits are automatically applied to all displayed figures  </li>
+    <li>enter the axis limits, x-range (xlim) and y-range (ylim), of interest in the entry boxes by clicking enter after entering each value. The new axis limits are automatically applied to all displayed figures associated with the last stack if the toggle <code>for all</code> is off, and to all displayed figures if this toggle is on. </li>
     <li>click a reference figure, then click <code>Get</code> to display its axis limits (xlim and ylim)</li>
     <li>click <code>Crop</code> to crop figures according to the displayed axis limits</li>
     <li>double-click a reference figure, then click <code>Resize</code> to match all other figures to its size</li>
