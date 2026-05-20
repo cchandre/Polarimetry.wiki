@@ -49,7 +49,7 @@
 * **Run analysis:** Click the _Analysis_ button in the left panel. The icon will turn to pause mode during the analysis process.
 * **Explore figures:** Review the generated figures (_Composite_, _Sticks_, _Histogram_, and _Intensity_).
     * **Controls:** Use the navigation toolbar at the bottom of figures to zoom, scroll, or save manually. 
-    * **Interactivity:** Hover the mouse over images to see variable values or over histogram bins to see the respective values over bins. Consult [Tutorial 5](./tutorial-5) for more tips on exploring figures interactively.
+    * **Interactivity:** Hover the mouse over images to see variable values or over histogram bins to see the respective values and counts over bins. Consult [Tutorial 5](./tutorial-5) for more tips on exploring figures interactively.
 * **Close figures:** Use the _Close figures_ button in the left panel to close all output figures.
 * **Reset workspace:** To clear the _Figures_, _Save output_, and _Variables_ tables, click the _trash_ button at the bottom right of the _Options_ tab.
 
