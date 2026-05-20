@@ -7,7 +7,7 @@
     * Choose the bin number of histograms by using the respective spinner.
 >[!NOTE] 
 >All features are interactive and apply both to shown and saved figures.
-* **Hover data:** When exploring _Composite_ figures, move your mouse over specific pixels to see the calculated values for the respective variables. Hover over histogram bins to see the exact count and variable values for that bin.
+* **Hover data:** When exploring _Composite_ and _Sticks_ figures, move your mouse over specific pixels to see the calculated values for the respective variables. Hover over histogram bins to see the counts and variable values for that bin.
 * **Use the navigation toolbar:** Every figure includes a standard navigation toolbar at the bottom:
     * _Home_: Reset to the original view.
     * _Pan/Zoom_: Click to zoom into the image or to scroll across zoomed regions.
