@@ -54,5 +54,5 @@ After the analysis, use the following buttons to evaluate performance:
     * $\psi$ values plotted as a function of $\rho$.
 
 > [!TIP]
-> **Filtering Results:** By default, the top 20 disk cones are displayed with their ID, full name, and standard deviation. Use the **spinner** to increase or decrease the number of top performers shown. Note that generated plots must be **saved manually**.
+> **Filtering Results:** By default, the top 20 disk cones are displayed with their ID, full name, and standard deviation, including at the very top the disk cone with no distortions for comparison; the latter is labeled with an asterisk. Use the **spinner** to increase or decrease the number of top performers shown. Note that generated plots must be **saved manually**.
 
