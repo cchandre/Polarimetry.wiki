@@ -46,3 +46,5 @@ Run the following command each time you want to use PyPOLAR
 source pypolar_env/bin/activate
 pypolar
 ```
+>[!NOTE]
+>Linux Font Rendering: On some Linux distributions, you may experience font rendering issues, such as blurry text or incorrect sizing. This is due to Tkinter's limited compatibility with modern Wayland display servers and high-DPI fractional scaling. If you experience severe blurriness, forcing your desktop environment to use an X11 session may improve the appearance. 
