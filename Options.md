@@ -55,7 +55,7 @@ The features below act interactively on displayed histograms and figures.
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/wiki/merge_w.png" alt=" " align="center" width="30">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/merge.png"  alt=" " align="center" width="30">
   <img alt="" align="center" width="30" src="https://github.com/cchandre/Polarimetry/blob/master/pypolar/icons/merge.png">
-</picture>: Click this button to merge the histograms of the variables selected in the Variables table. Select the folder containing the <code>.mat</code> files to be concatenated. </li>
+</picture>: Click this button to merge the data (values of variables per pixel) or the histograms of the variables selected in the Variables table. For histogram concatenation, select the folder containing the <code>.mat</code> files to be concatenated. For data concatenation, select the folder containing the <code>.mat</code> or <code>.csv</code> files to be concatenated. </li>
 
 <li> Checkbox <code>per ROI</code>: if ticked, the results in histograms and in the excel files are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. It acts interactively on displayed histograms of grouped ROIs to convert them to histograms per ROI and vice versa. </li>
 
