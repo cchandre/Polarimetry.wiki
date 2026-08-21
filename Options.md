@@ -62,7 +62,7 @@ the folder containing the data files to be concatenated. The concatenated <code>
 
 For histogram concatenation, click on Show or/and Save Histogram in the Figures table and select the variables in the Variables table. Then follow the same procedure as for data concatenation. </li>
 
-<li> Checkbox <code>per ROI</code>: if ticked, the results in histograms and in data files (<code>.xlsx</code>, <code>.mat</code> or <code>.csv</code>) are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. It acts interactively on displayed histograms of grouped ROIs to convert them to histograms per ROI and vice versa. </li>
+<li> Checkbox <code>per ROI</code>: if ticked, the results in histograms and in data files (<code>.xlsx</code>, <code>.mat</code> and <code>.csv</code>) are displayed and saved separately for each ROI; otherwise, the results are displayed and saved by grouping all ROIs. It acts interactively on displayed histograms of grouped ROIs to convert them to histograms per ROI and vice versa. </li>
 
 </ul>
 
