@@ -3,7 +3,13 @@
 A **Region of Interest (ROI)** is a closed area within an image used to isolate specific data for analysis. You can define multiple polygon or freeform ROIs before starting the polarimetry analysis. 
 
 > [!IMPORTANT]
-> To ensure accurate data, ROIs should not overlap with one another.
+> Handling Overlapping ROIs Across Versions:
+>
+>	• Version 2.9.3 and earlier: Pixels belonging to several ROIs are only taken into account for the last of these ROIs, regardless of whether ROIs are analyzed together (grouped) or separately (with the per ROI checkbox ticked).
+>
+>	• Version 2.9.4 onwards: When analyzing ROIs separately (per ROI checked), pixels belonging to several ROIs are evaluated independently for each ROI.
+>
+> Note: To count pixels belonging to several ROIs multiple times in a grouped analysis in v2.9.4, run the analysis per ROI first and concatenate the output data using the concatenation feature.
 
 <p>To manage your selections, open the <a href="https://github.com/cchandre/Polarimetry/wiki/roi-manager"> ROI Manager</a> by clicking the 
 <picture>
